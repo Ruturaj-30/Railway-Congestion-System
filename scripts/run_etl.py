@@ -1,7 +1,8 @@
 """
 run_etl.py
 ----------
-Runs the ETL pipeline on the CSV files in data/raw and prints a summary.
+Runs the ETL pipeline on the CSV files in data/raw, then the congestion
+analysis, and prints a summary of both.
 
 Run from the project folder:
     python scripts/run_etl.py            (normal run)
@@ -14,9 +15,11 @@ import sys
 PROJECT_FOLDER = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, PROJECT_FOLDER)
 
+from backend.services.congestion import run_congestion_analysis  # noqa: E402
 from backend.services.etl import run_etl  # noqa: E402
 
-if __name__ == "__main__":
+
+def main():
     force = "--force" in sys.argv
     raw_folder = os.path.join(PROJECT_FOLDER, "data", "raw")
 
@@ -24,9 +27,18 @@ if __name__ == "__main__":
     result = run_etl(raw_folder, force=force)
 
     if result["status"] == "SKIPPED":
-        print("SKIPPED:", result["message"])
-        sys.exit(0)
+        print("ETL SKIPPED:", result["message"])
+    else:
+        print_etl_summary(result)
 
+    print("\nRunning congestion analysis ...")
+    analysis = run_congestion_analysis()
+    print(f"  Time windows analysed : {analysis['windows_analysed']}")
+    print(f"  Platform conflicts    : {analysis['platform_conflicts']}")
+    print(f"  Windows flagged       : {analysis['windows_flagged']}  (possible congestion, for review)")
+
+
+def print_etl_summary(result):
     print(f"Status        : {result['status']}  (run #{result['run_id']})")
     print(f"Rows read     : {result['rows_read']}")
     print(f"Rows loaded   : {result['rows_loaded']}")
@@ -39,3 +51,7 @@ if __name__ == "__main__":
     print(f"\nData-quality issues found: {result['issues_found']}")
     for issue_type, count in sorted(result["issues_by_type"].items()):
         print(f"  {issue_type:<22} {count:>5}")
+
+
+if __name__ == "__main__":
+    main()
