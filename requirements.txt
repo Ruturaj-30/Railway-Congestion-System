@@ -1,0 +1,13 @@
+fastapi==0.165.0
+uvicorn==0.54.0
+pydantic==2.14.4
+python-multipart==0.0.34
+sqlalchemy==2.1.9
+psycopg2-binary==2.9.13
+python-dotenv==1.2.4
+pandas==3.1.1
+numpy==2.5.5
+streamlit==1.67.0
+plotly==7.2.0
+matplotlib==3.11.2
+requests==2.34.2
