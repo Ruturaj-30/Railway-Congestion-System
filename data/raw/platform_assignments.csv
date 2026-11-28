@@ -1,0 +1,541 @@
+assignment_id,schedule_id,train_id,assigned_platform,assignment_type,assigned_at,reason
+ASG-0001,SCH-0001,T12001,PF6,Planned,01/11/2026 11:15,Timetable allocation
+ASG-0002,SCH-0002,T12008,P3,Planned,2026-11-01 10:05:00,Timetable allocation
+ASG-0003,SCH-0003,T12015,PF-3,Planned,2026-11-01 14:05:00,Timetable allocation
+ASG-0004,SCH-0004,T12022,PF3,Planned,01-Nov-2026 10:15 AM,Timetable allocation
+ASG-0005,SCH-0005,T12029,PF-2,Planned,2026-11-01 17:20:00,Timetable allocation
+ASG-0006,SCH-0006,T12036,Platform 1,Planned,2026-11-01T10:55,Timetable allocation
+ASG-0007,SCH-0007,T12043,P4,Planned,2026-11-01 13:40:00,Timetable allocation
+ASG-0008,SCH-0007,T12043,plat 1,Change,2026-11-02 06:20:00,Platform occupied
+ASG-0009,SCH-0008,T12050,Platform 4,Planned,2026-11-01 17:50:00,Timetable allocation
+ASG-0010,SCH-0009,T12057,PF-3,Planned,2026-11-01 08:00:00,Timetable allocation
+ASG-0011,SCH-0010,T12064,PF2,Planned,01-Nov-2026 08:00 AM,Timetable allocation
+ASG-0012,SCH-0011,T12071,Platform 2,Planned,2026-11-01 15:05:00,Timetable allocation
+ASG-0013,SCH-0012,T12078,PF-1,Planned,2026-11-01T08:55,Timetable allocation
+ASG-0014,SCH-0013,T12085,plat 4,Planned,2026-11-01 11:00:00,Timetable allocation
+ASG-0015,SCH-0014,T12092,P3,Planned,2026-11-01 09:05:00,Timetable allocation
+ASG-0016,SCH-0015,T12099,P4,Planned,2026-11-01 12:30:00,Timetable allocation
+ASG-0017,SCH-0016,T12106,PF-4,Planned,2026-11-01T13:40,Timetable allocation
+ASG-0018,SCH-0017,T12113,P6,Planned,2026-11-01 12:40:00,Timetable allocation
+ASG-0019,SCH-0017,T12113,P5,Change,02/11/2026 08:04,Platform occupied
+ASG-0020,SCH-0018,T12120,PF3,Planned,2026-11-01T13:50,Timetable allocation
+ASG-0021,SCH-0019,T12127,P2,Planned,2026-11-01 09:50:00,Timetable allocation
+ASG-0022,SCH-0020,T12134,Platform 5,Planned,2026-11-01 18:50:00,Timetable allocation
+ASG-0023,SCH-0020,T12134,6,Change,02-Nov-2026 08:24 AM,Operational decision
+ASG-0024,SCH-0021,T12141,P2,Planned,2026-11-01 19:55:00,Timetable allocation
+ASG-0025,SCH-0022,T12148,P6,Planned,2026-11-01 11:55:00,Timetable allocation
+ASG-0026,SCH-0023,T12155,P6,Planned,01-Nov-2026 03:00 PM,Timetable allocation
+ASG-0027,SCH-0024,T12162,PF2,Planned,01/11/2026 17:30,Timetable allocation
+ASG-0028,SCH-0025,T12169,plat 1,Planned,2026-11-01 16:30:00,Timetable allocation
+ASG-0029,SCH-0026,T12176,Platform 1,Planned,2026-11-01 12:35:00,Timetable allocation
+ASG-0030,SCH-0027,T12183,PF-6,Planned,2026-11-01T11:40,Timetable allocation
+ASG-0031,SCH-0028,T12190,Platform 3,Planned,2026-11-01T13:50,Timetable allocation
+ASG-0032,SCH-0029,T12197,PF-2,Planned,01-Nov-2026 06:10 PM,Timetable allocation
+ASG-0033,SCH-0030,T12204,Platform 4,Planned,01/11/2026 11:30,Timetable allocation
+ASG-0034,SCH-0031,T12211,Platform 5,Planned,01/11/2026 21:35,Timetable allocation
+ASG-0035,SCH-0032,T12218,plat 2,Planned,2026-11-01 14:55:00,Timetable allocation
+ASG-0036,SCH-0033,T12225,plat 2,Planned,2026-11-01T15:00,Timetable allocation
+ASG-0037,SCH-0034,T12232,PF-2,Planned,2026-11-01 17:10:00,Timetable allocation
+ASG-0038,SCH-0035,T12239,PF-1,Planned,01/11/2026 15:15,Timetable allocation
+ASG-0039,SCH-0035,T12239,5,Change,2026-11-02 11:07:00,Maintenance
+ASG-0040,SCH-0036,T12246,PF-2,Planned,01/11/2026 13:10,Timetable allocation
+ASG-0041,SCH-0037,T12253,P4,Planned,2026-11-01 13:55:00,Timetable allocation
+ASG-0042,SCH-0038,T12260,PF-6,Planned,2026-11-01 19:35:00,Timetable allocation
+ASG-0043,SCH-0039,T12267,Platform 2,Planned,2026-11-02 02:50:00,Timetable allocation
+ASG-0044,SCH-0040,T12274,P2,Planned,2026-11-01 18:00:00,Timetable allocation
+ASG-0045,SCH-0041,T12281,P6,Planned,2026-11-01 15:05:00,Timetable allocation
+ASG-0046,SCH-0042,T12288,PF-6,Planned,01-Nov-2026 04:30 PM,Timetable allocation
+ASG-0047,SCH-0042,T12288,PF3,Change,2026-11-02 15:17:00,Late running
+ASG-0048,SCH-0043,T12295,PF-2,Planned,2026-11-01 20:45:00,Timetable allocation
+ASG-0049,SCH-0044,T12302,P6,Planned,01-Nov-2026 09:05 PM,Timetable allocation
+ASG-0050,SCH-0045,T12309,P3,Planned,2026-11-01 17:10:00,Timetable allocation
+ASG-0051,SCH-0046,T12316,P1,Planned,2026-11-01 23:25:00,Timetable allocation
+ASG-0052,SCH-0047,T12323,Platform 4,Planned,2026-11-01 23:45:00,Timetable allocation
+ASG-0053,SCH-0048,T12330,P6,Planned,01-Nov-2026 11:50 PM,Timetable allocation
+ASG-0054,SCH-0048,T12330,P3,Change,2026-11-02 16:22:00,Operational decision
+ASG-0055,SCH-0049,T12337,P6,Planned,2026-11-02 03:55:00,Timetable allocation
+ASG-0056,SCH-0050,T12344,Platform 4,Planned,2026-11-01 17:00:00,Timetable allocation
+ASG-0057,SCH-0051,T12351,plat 5,Planned,2026-11-01 18:05:00,Timetable allocation
+ASG-0058,SCH-0052,T12358,PF-3,Planned,2026-11-02T04:25,Timetable allocation
+ASG-0059,SCH-0053,T12365,Platform 6,Planned,2026-11-02 00:35:00,Timetable allocation
+ASG-0060,SCH-0054,T12372,Platform 4,Planned,2026-11-01 21:45:00,Timetable allocation
+ASG-0061,SCH-0055,T12379,PF2,Planned,2026-11-01 21:50:00,Timetable allocation
+ASG-0062,SCH-0056,T12386,PF-6,Planned,2026-11-02 04:10:00,Timetable allocation
+ASG-0063,SCH-0057,T12393,PF-3,Planned,2026-11-02 03:10:00,Timetable allocation
+ASG-0064,SCH-0058,T12400,PF-4,Planned,01/11/2026 21:20,Timetable allocation
+ASG-0065,SCH-0059,T12407,Platform 4,Planned,2026-11-02 02:55:00,Timetable allocation
+ASG-0066,SCH-0060,T12414,P6,Planned,01/11/2026 21:20,Timetable allocation
+ASG-0067,SCH-0061,T12421,Platform 5,Planned,2026-11-01 23:20:00,Timetable allocation
+ASG-0068,SCH-0062,T12428,Platform 2,Planned,01/11/2026 20:20,Timetable allocation
+ASG-0069,SCH-0063,T12435,Platform 2,Planned,2026-11-02 05:40:00,Timetable allocation
+ASG-0070,SCH-0064,T12442,P3,Planned,2026-11-02 03:50:00,Timetable allocation
+ASG-0071,SCH-0065,T12449,Platform 2,Planned,2026-11-01 23:55:00,Timetable allocation
+ASG-0072,SCH-0066,T12456,P2,Planned,2026-11-02 06:05:00,Timetable allocation
+ASG-0073,SCH-0067,T12463,PF5,Planned,2026-11-02 04:35:00,Timetable allocation
+ASG-0074,SCH-0068,T12470,plat 6,Planned,2026-11-02 01:20:00,Timetable allocation
+ASG-0075,SCH-0069,T12477,PF-6,Planned,2026-11-02 09:30:00,Timetable allocation
+ASG-0076,SCH-0070,T12484,PF3,Planned,2026-11-02 03:45:00,Timetable allocation
+ASG-0077,SCH-0071,T12491,Platform 4,Planned,2026-11-02 09:15:00,Timetable allocation
+ASG-0078,SCH-0072,T12498,plat 6,Planned,2026-11-02 06:00:00,Timetable allocation
+ASG-0079,SCH-0073,T12001,plat 6,Planned,2026-11-02 09:15:00,Timetable allocation
+ASG-0080,SCH-0074,T12008,PF3,Planned,02-Nov-2026 02:05 PM,Timetable allocation
+ASG-0081,SCH-0075,T12015,PF-3,Planned,2026-11-02 12:05:00,Timetable allocation
+ASG-0082,SCH-0076,T12022,PF-3,Planned,2026-11-02 14:15:00,Timetable allocation
+ASG-0083,SCH-0077,T12029,PF-2,Planned,2026-11-02 07:20:00,Timetable allocation
+ASG-0084,SCH-0078,T12036,PF-1,Planned,2026-11-02 14:55:00,Timetable allocation
+ASG-0085,SCH-0079,T12043,plat 4,Planned,02/11/2026 08:40,Timetable allocation
+ASG-0086,SCH-0080,T12050,P4,Planned,2026-11-02 09:50:00,Timetable allocation
+ASG-0087,SCH-0081,T12057,PF3,Planned,2026-11-02 13:00:00,Timetable allocation
+ASG-0088,SCH-0082,T12064,PF-2,Planned,2026-11-02 18:00:00,Timetable allocation
+ASG-0089,SCH-0083,T12071,plat 2,Planned,2026-11-02 14:05:00,Timetable allocation
+ASG-0090,SCH-0084,T12078,1,Planned,02/11/2026 15:55,Timetable allocation
+ASG-0091,SCH-0085,T12085,P4,Planned,2026-11-02 16:00:00,Timetable allocation
+ASG-0092,SCH-0086,T12092,Platform 3,Planned,2026-11-02T11:05,Timetable allocation
+ASG-0093,SCH-0087,T12099,P4,Planned,2026-11-02 09:30:00,Timetable allocation
+ASG-0094,SCH-0088,T12106,PF-4,Planned,2026-11-02 13:40:00,Timetable allocation
+ASG-0095,SCH-0089,T12113,PF-6,Planned,2026-11-02 10:40:00,Timetable allocation
+ASG-0096,SCH-0090,T12120,Platform 3,Planned,2026-11-02 12:50:00,Timetable allocation
+ASG-0097,SCH-0091,T12127,PF-2,Planned,2026-11-02 13:50:00,Timetable allocation
+ASG-0098,SCH-0092,T12134,5,Planned,02/11/2026 19:50,Timetable allocation
+ASG-0099,SCH-0093,T12141,PF-2,Planned,2026-11-02 11:55:00,Timetable allocation
+ASG-0100,SCH-0094,T12148,Platform 6,Planned,2026-11-02 10:55:00,Timetable allocation
+ASG-0101,SCH-0095,T12155,P6,Planned,2026-11-02 13:00:00,Timetable allocation
+ASG-0102,SCH-0096,T12162,PF2,Planned,2026-11-02 19:30:00,Timetable allocation
+ASG-0103,SCH-0096,T12162,P5,Change,03-Nov-2026 09:17 AM,Maintenance
+ASG-0104,SCH-0097,T12169,P1,Planned,02/11/2026 15:30,Timetable allocation
+ASG-0105,SCH-0098,T12176,PF-1,Planned,2026-11-02 18:35:00,Timetable allocation
+ASG-0106,SCH-0099,T12183,P6,Planned,2026-11-02 11:40:00,Timetable allocation
+ASG-0107,SCH-0100,T12190,plat 3,Planned,2026-11-02 09:50:00,Timetable allocation
+ASG-0108,SCH-0101,T12197,PF-2,Planned,02-Nov-2026 10:10 AM,Timetable allocation
+ASG-0109,SCH-0102,T12204,plat 4,Planned,2026-11-02 18:30:00,Timetable allocation
+ASG-0110,SCH-0103,T12211,Platform 5,Planned,2026-11-02 22:35:00,Timetable allocation
+ASG-0111,SCH-0104,T12218,plat 2,Planned,2026-11-02T22:55,Timetable allocation
+ASG-0112,SCH-0104,T12218,PF5,Change,2026-11-03 10:31:00,Operational decision
+ASG-0113,SCH-0105,T12225,2,Planned,02/11/2026 23:00,Timetable allocation
+ASG-0114,SCH-0106,T12232,plat 2,Planned,2026-11-02 22:10:00,Timetable allocation
+ASG-0115,SCH-0106,T12232,P3,Change,03-Nov-2026 10:49 AM,Operational decision
+ASG-0116,SCH-0107,T12239,Platform 1,Planned,2026-11-02 14:15:00,Timetable allocation
+ASG-0117,SCH-0108,T12246,plat 2,Planned,02/11/2026 19:10,Timetable allocation
+ASG-0118,SCH-0109,T12253,Platform 4,Planned,2026-11-02 23:55:00,Timetable allocation
+ASG-0119,SCH-0110,T12260,PF-6,Planned,2026-11-02 19:35:00,Timetable allocation
+ASG-0120,SCH-0111,T12267,Platform 2,Planned,2026-11-02 22:50:00,Timetable allocation
+ASG-0121,SCH-0112,T12274,plat 2,Planned,2026-11-02 20:00:00,Timetable allocation
+ASG-0122,SCH-0113,T12281,6,Planned,02/11/2026 22:05,Timetable allocation
+ASG-0123,SCH-0114,T12288,plat 6,Planned,2026-11-02 21:30:00,Timetable allocation
+ASG-0124,SCH-0115,T12295,PF2,Planned,03-Nov-2026 02:45 AM,Timetable allocation
+ASG-0125,SCH-0116,T12302,Platform 6,Planned,2026-11-03 02:05:00,Timetable allocation
+ASG-0126,SCH-0117,T12309,PF3,Planned,03/11/2026 02:10,Timetable allocation
+ASG-0127,SCH-0118,T12316,P1,Planned,2026-11-03 04:25:00,Timetable allocation
+ASG-0128,SCH-0119,T12323,Platform 4,Planned,03/11/2026 03:45,Timetable allocation
+ASG-0129,SCH-0120,T12330,PF6,Planned,2026-11-02 21:50:00,Timetable allocation
+ASG-0130,SCH-0121,T12337,PF-6,Planned,2026-11-03 00:55:00,Timetable allocation
+ASG-0131,SCH-0122,T12344,PF-4,Planned,2026-11-03 03:00:00,Timetable allocation
+ASG-0132,SCH-0123,T12351,plat 5,Planned,03/11/2026 01:05,Timetable allocation
+ASG-0133,SCH-0124,T12358,PF-3,Planned,03/11/2026 00:25,Timetable allocation
+ASG-0134,SCH-0125,T12365,P6,Planned,03/11/2026 02:35,Timetable allocation
+ASG-0135,SCH-0126,T12372,PF-4,Planned,02-Nov-2026 11:45 PM,Timetable allocation
+ASG-0136,SCH-0127,T12379,2,Planned,2026-11-02 19:50:00,Timetable allocation
+ASG-0137,SCH-0128,T12386,Platform 6,Planned,2026-11-02 22:10:00,Timetable allocation
+ASG-0138,SCH-0129,T12393,PF3,Planned,2026-11-03 01:10:00,Timetable allocation
+ASG-0139,SCH-0130,T12400,Platform 4,Planned,2026-11-02 18:20:00,Timetable allocation
+ASG-0140,SCH-0131,T12407,plat 4,Planned,2026-11-02 22:55:00,Timetable allocation
+ASG-0141,SCH-0132,T12414,PF6,Planned,2026-11-02 19:20:00,Timetable allocation
+ASG-0142,SCH-0133,T12421,Platform 5,Planned,2026-11-03 07:20:00,Timetable allocation
+ASG-0143,SCH-0134,T12428,PF-2,Planned,2026-11-02 22:20:00,Timetable allocation
+ASG-0144,SCH-0135,T12435,P2,Planned,2026-11-02 20:40:00,Timetable allocation
+ASG-0145,SCH-0136,T12442,P3,Planned,2026-11-02 20:50:00,Timetable allocation
+ASG-0146,SCH-0137,T12449,plat 2,Planned,2026-11-02 22:55:00,Timetable allocation
+ASG-0147,SCH-0138,T12456,P2,Planned,03/11/2026 03:05,Timetable allocation
+ASG-0148,SCH-0139,T12463,PF-5,Planned,2026-11-03 01:35:00,Timetable allocation
+ASG-0149,SCH-0140,T12470,Platform 6,Planned,03/11/2026 02:20,Timetable allocation
+ASG-0150,SCH-0141,T12477,P6,Planned,2026-11-03 04:30:00,Timetable allocation
+ASG-0151,SCH-0142,T12484,P3,Planned,2026-11-03 07:45:00,Timetable allocation
+ASG-0152,SCH-0143,T12491,P4,Planned,03/11/2026 01:15,Timetable allocation
+ASG-0153,SCH-0144,T12498,P6,Planned,03/11/2026 07:00,Timetable allocation
+ASG-0154,SCH-0145,T12001,P6,Planned,2026-11-03T10:15,Timetable allocation
+ASG-0155,SCH-0146,T12008,P3,Planned,2026-11-03 11:05:00,Timetable allocation
+ASG-0156,SCH-0147,T12015,plat 3,Planned,2026-11-03 15:05:00,Timetable allocation
+ASG-0157,SCH-0148,T12022,P3,Planned,2026-11-03T05:15,Timetable allocation
+ASG-0158,SCH-0149,T12029,P2,Planned,03-Nov-2026 09:20 AM,Timetable allocation
+ASG-0159,SCH-0150,T12036,P1,Planned,03/11/2026 06:55,Timetable allocation
+ASG-0160,SCH-0151,T12043,P4,Planned,03-Nov-2026 08:40 AM,Timetable allocation
+ASG-0161,SCH-0152,T12050,P4,Planned,2026-11-03 17:50:00,Timetable allocation
+ASG-0162,SCH-0153,T12057,P3,Planned,2026-11-03 10:00:00,Timetable allocation
+ASG-0163,SCH-0154,T12064,P2,Planned,03-Nov-2026 08:00 AM,Timetable allocation
+ASG-0164,SCH-0154,T12064,PF1,Change,04/11/2026 06:23,Operational decision
+ASG-0165,SCH-0155,T12071,plat 2,Planned,2026-11-03 17:05:00,Timetable allocation
+ASG-0166,SCH-0156,T12078,P1,Planned,2026-11-03 08:55:00,Timetable allocation
+ASG-0167,SCH-0157,T12085,P4,Planned,2026-11-03 18:00:00,Timetable allocation
+ASG-0168,SCH-0158,T12092,PF-3,Planned,03/11/2026 11:05,Timetable allocation
+ASG-0169,SCH-0159,T12099,P4,Planned,03/11/2026 12:30,Timetable allocation
+ASG-0170,SCH-0160,T12106,plat 4,Planned,03/11/2026 08:40,Timetable allocation
+ASG-0171,SCH-0161,T12113,P6,Planned,03/11/2026 14:40,Timetable allocation
+ASG-0172,SCH-0162,T12120,Platform 3,Planned,2026-11-03 09:50:00,Timetable allocation
+ASG-0173,SCH-0163,T12127,P2,Planned,2026-11-03T14:50,Timetable allocation
+ASG-0174,SCH-0164,T12134,P5,Planned,2026-11-03 14:50:00,Timetable allocation
+ASG-0175,SCH-0165,T12141,PF-2,Planned,2026-11-03T15:55,Timetable allocation
+ASG-0176,SCH-0166,T12148,P6,Planned,2026-11-03 15:55:00,Timetable allocation
+ASG-0177,SCH-0166,T12148,P3,Change,2026-11-04 08:45:00,Maintenance
+ASG-0178,SCH-0167,T12155,P6,Planned,03-Nov-2026 06:00 PM,Timetable allocation
+ASG-0179,SCH-0168,T12162,PF-2,Planned,2026-11-03T09:30,Timetable allocation
+ASG-0180,SCH-0169,T12169,P1,Planned,2026-11-03 17:30:00,Timetable allocation
+ASG-0181,SCH-0170,T12176,plat 1,Planned,2026-11-03 19:35:00,Timetable allocation
+ASG-0182,SCH-0171,T12183,PF-6,Planned,03-Nov-2026 04:40 PM,Timetable allocation
+ASG-0183,SCH-0172,T12190,Platform 3,Planned,2026-11-03 16:50:00,Timetable allocation
+ASG-0184,SCH-0173,T12197,Platform 2,Planned,2026-11-03 11:10:00,Timetable allocation
+ASG-0185,SCH-0174,T12204,PF4,Planned,03-Nov-2026 05:30 PM,Timetable allocation
+ASG-0186,SCH-0175,T12211,P5,Planned,03-Nov-2026 02:35 PM,Timetable allocation
+ASG-0187,SCH-0176,T12218,PF-2,Planned,2026-11-03 19:55:00,Timetable allocation
+ASG-0188,SCH-0177,T12225,Platform 2,Planned,2026-11-03 12:00:00,Timetable allocation
+ASG-0189,SCH-0178,T12232,Platform 2,Planned,03/11/2026 17:10,Timetable allocation
+ASG-0190,SCH-0179,T12239,P1,Planned,2026-11-03 22:15:00,Timetable allocation
+ASG-0191,SCH-0180,T12246,Platform 2,Planned,2026-11-03 13:10:00,Timetable allocation
+ASG-0192,SCH-0181,T12253,PF4,Planned,2026-11-03T16:55,Timetable allocation
+ASG-0193,SCH-0182,T12260,PF-6,Planned,2026-11-03 18:35:00,Timetable allocation
+ASG-0194,SCH-0183,T12267,PF-2,Planned,2026-11-03 15:50:00,Timetable allocation
+ASG-0195,SCH-0183,T12267,Platform 3,Change,2026-11-04 14:41:00,Late running
+ASG-0196,SCH-0184,T12274,PF-2,Planned,2026-11-04 00:00:00,Timetable allocation
+ASG-0197,SCH-0185,T12281,Platform 6,Planned,2026-11-03 16:05:00,Timetable allocation
+ASG-0198,SCH-0186,T12288,6,Planned,04-Nov-2026 12:30 AM,Timetable allocation
+ASG-0199,SCH-0186,T12288,PF3,Change,2026-11-04 14:53:00,Late running
+ASG-0200,SCH-0187,T12295,P2,Planned,2026-11-03 17:45:00,Timetable allocation
+ASG-0201,SCH-0188,T12302,PF-6,Planned,2026-11-04 01:05:00,Timetable allocation
+ASG-0202,SCH-0189,T12309,PF-3,Planned,2026-11-03 17:10:00,Timetable allocation
+ASG-0203,SCH-0190,T12316,P1,Planned,03/11/2026 23:25,Timetable allocation
+ASG-0204,SCH-0191,T12323,PF-4,Planned,2026-11-04 01:45:00,Timetable allocation
+ASG-0205,SCH-0192,T12330,P6,Planned,04-Nov-2026 12:50 AM,Timetable allocation
+ASG-0206,SCH-0193,T12337,PF-6,Planned,2026-11-03 23:55:00,Timetable allocation
+ASG-0207,SCH-0194,T12344,Platform 4,Planned,2026-11-03T21:00,Timetable allocation
+ASG-0208,SCH-0195,T12351,PF-5,Planned,2026-11-04 03:05:00,Timetable allocation
+ASG-0209,SCH-0196,T12358,Platform 3,Planned,2026-11-03 20:25:00,Timetable allocation
+ASG-0210,SCH-0197,T12365,P6,Planned,2026-11-04 02:35:00,Timetable allocation
+ASG-0211,SCH-0198,T12372,PF4,Planned,2026-11-03 17:45:00,Timetable allocation
+ASG-0212,SCH-0199,T12379,Platform 2,Planned,04/11/2026 04:50,Timetable allocation
+ASG-0213,SCH-0200,T12386,PF-6,Planned,04/11/2026 00:10,Timetable allocation
+ASG-0214,SCH-0201,T12393,PF-3,Planned,2026-11-03 20:10:00,Timetable allocation
+ASG-0215,SCH-0202,T12400,P4,Planned,2026-11-03 20:20:00,Timetable allocation
+ASG-0216,SCH-0203,T12407,P4,Planned,04/11/2026 05:55,Timetable allocation
+ASG-0217,SCH-0204,T12414,P6,Planned,2026-11-03 23:20:00,Timetable allocation
+ASG-0218,SCH-0205,T12421,Platform 5,Planned,04/11/2026 06:20,Timetable allocation
+ASG-0219,SCH-0206,T12428,plat 2,Planned,2026-11-03 21:20:00,Timetable allocation
+ASG-0220,SCH-0207,T12435,P2,Planned,2026-11-04 07:40:00,Timetable allocation
+ASG-0221,SCH-0208,T12442,plat 3,Planned,2026-11-04 06:50:00,Timetable allocation
+ASG-0222,SCH-0208,T12442,PF5,Change,2026-11-04 19:36:00,Operational decision
+ASG-0223,SCH-0209,T12449,PF-2,Planned,04/11/2026 03:55,Timetable allocation
+ASG-0224,SCH-0210,T12456,PF2,Planned,2026-11-04 00:05:00,Timetable allocation
+ASG-0225,SCH-0211,T12463,P5,Planned,2026-11-03T20:35,Timetable allocation
+ASG-0226,SCH-0212,T12470,P6,Planned,2026-11-04 00:20:00,Timetable allocation
+ASG-0227,SCH-0213,T12477,Platform 6,Planned,04/11/2026 08:30,Timetable allocation
+ASG-0228,SCH-0214,T12484,Platform 3,Planned,2026-11-04 08:45:00,Timetable allocation
+ASG-0229,SCH-0215,T12491,P4,Planned,2026-11-04 06:15:00,Timetable allocation
+ASG-0230,SCH-0216,T12498,P6,Planned,2026-11-04 01:00:00,Timetable allocation
+ASG-0231,SCH-0216,T12498,P1,Change,04/11/2026 22:24,Late running
+ASG-0232,SCH-0217,T12001,PF-6,Planned,2026-11-04 05:15:00,Timetable allocation
+ASG-0233,SCH-0218,T12008,PF-3,Planned,2026-11-04 10:05:00,Timetable allocation
+ASG-0234,SCH-0219,T12015,Platform 3,Planned,04-Nov-2026 01:05 PM,Timetable allocation
+ASG-0235,SCH-0219,T12015,Platform 1,Change,05/11/2026 04:51,Maintenance
+ASG-0236,SCH-0220,T12022,P3,Planned,2026-11-04 16:15:00,Timetable allocation
+ASG-0237,SCH-0221,T12029,P2,Planned,04-Nov-2026 01:20 PM,Timetable allocation
+ASG-0238,SCH-0222,T12036,Platform 1,Planned,2026-11-04T17:55,Timetable allocation
+ASG-0239,SCH-0223,T12043,Platform 4,Planned,04/11/2026 08:40,Timetable allocation
+ASG-0240,SCH-0224,T12050,P4,Planned,2026-11-04 17:50:00,Timetable allocation
+ASG-0241,SCH-0225,T12057,P3,Planned,04-Nov-2026 08:00 AM,Timetable allocation
+ASG-0242,SCH-0226,T12064,P2,Planned,2026-11-04 08:00:00,Timetable allocation
+ASG-0243,SCH-0227,T12071,Platform 2,Planned,2026-11-04 11:05:00,Timetable allocation
+ASG-0244,SCH-0228,T12078,plat 1,Planned,2026-11-04 18:55:00,Timetable allocation
+ASG-0245,SCH-0229,T12085,PF-4,Planned,2026-11-04 18:00:00,Timetable allocation
+ASG-0246,SCH-0230,T12092,P3,Planned,04/11/2026 18:05,Timetable allocation
+ASG-0247,SCH-0231,T12099,P4,Planned,2026-11-04 20:30:00,Timetable allocation
+ASG-0248,SCH-0232,T12106,P4,Planned,2026-11-04 17:40:00,Timetable allocation
+ASG-0249,SCH-0233,T12113,P6,Planned,2026-11-04 13:40:00,Timetable allocation
+ASG-0250,SCH-0234,T12120,Platform 3,Planned,04-Nov-2026 09:50 AM,Timetable allocation
+ASG-0251,SCH-0235,T12127,PF-2,Planned,04/11/2026 20:50,Timetable allocation
+ASG-0252,SCH-0236,T12134,Platform 5,Planned,04-Nov-2026 02:50 PM,Timetable allocation
+ASG-0253,SCH-0237,T12141,Platform 2,Planned,2026-11-04 09:55:00,Timetable allocation
+ASG-0254,SCH-0238,T12148,P6,Planned,2026-11-04 09:55:00,Timetable allocation
+ASG-0255,SCH-0239,T12155,P6,Planned,04-Nov-2026 07:00 PM,Timetable allocation
+ASG-0256,SCH-0240,T12162,PF-2,Planned,04/11/2026 16:30,Timetable allocation
+ASG-0257,SCH-0241,T12169,P1,Planned,04-Nov-2026 07:30 PM,Timetable allocation
+ASG-0258,SCH-0242,T12176,PF1,Planned,2026-11-04 19:35:00,Timetable allocation
+ASG-0259,SCH-0243,T12183,Platform 6,Planned,2026-11-04 18:40:00,Timetable allocation
+ASG-0260,SCH-0244,T12190,PF-3,Planned,2026-11-04 15:50:00,Timetable allocation
+ASG-0261,SCH-0245,T12197,P2,Planned,04/11/2026 13:10,Timetable allocation
+ASG-0262,SCH-0246,T12204,Platform 4,Planned,2026-11-04 18:30:00,Timetable allocation
+ASG-0263,SCH-0247,T12211,PF-5,Planned,2026-11-04 11:35:00,Timetable allocation
+ASG-0264,SCH-0248,T12218,PF-2,Planned,2026-11-04 20:55:00,Timetable allocation
+ASG-0265,SCH-0249,T12225,P2,Planned,2026-11-04 23:00:00,Timetable allocation
+ASG-0266,SCH-0250,T12232,plat 2,Planned,2026-11-04 11:10:00,Timetable allocation
+ASG-0267,SCH-0251,T12239,PF1,Planned,04/11/2026 11:15,Timetable allocation
+ASG-0268,SCH-0252,T12246,2,Planned,2026-11-04 18:10:00,Timetable allocation
+ASG-0269,SCH-0253,T12253,P4,Planned,2026-11-04 13:55:00,Timetable allocation
+ASG-0270,SCH-0254,T12260,plat 6,Planned,2026-11-04 15:35:00,Timetable allocation
+ASG-0271,SCH-0255,T12267,Platform 2,Planned,2026-11-05 01:50:00,Timetable allocation
+ASG-0272,SCH-0255,T12267,P3,Change,2026-11-05 14:25:00,Platform occupied
+ASG-0273,SCH-0256,T12274,Platform 2,Planned,2026-11-04 15:00:00,Timetable allocation
+ASG-0274,SCH-0257,T12281,P6,Planned,2026-11-05 03:05:00,Timetable allocation
+ASG-0275,SCH-0258,T12288,P6,Planned,2026-11-05 01:30:00,Timetable allocation
+ASG-0276,SCH-0259,T12295,P2,Planned,2026-11-04 21:45:00,Timetable allocation
+ASG-0277,SCH-0260,T12302,PF-6,Planned,2026-11-04 20:05:00,Timetable allocation
+ASG-0278,SCH-0261,T12309,Platform 3,Planned,04/11/2026 16:10,Timetable allocation
+ASG-0279,SCH-0262,T12316,PF-1,Planned,2026-11-05 03:25:00,Timetable allocation
+ASG-0280,SCH-0262,T12316,PF-4,Change,2026-11-05T15:45,Operational decision
+ASG-0281,SCH-0263,T12323,PF4,Planned,2026-11-04T22:45,Timetable allocation
+ASG-0282,SCH-0264,T12330,P6,Planned,2026-11-05T01:50,Timetable allocation
+ASG-0283,SCH-0265,T12337,PF6,Planned,05-Nov-2026 04:55 AM,Timetable allocation
+ASG-0284,SCH-0266,T12344,Platform 4,Planned,04/11/2026 17:00,Timetable allocation
+ASG-0285,SCH-0267,T12351,Platform 5,Planned,05/11/2026 03:05,Timetable allocation
+ASG-0286,SCH-0268,T12358,P3,Planned,2026-11-04 23:25:00,Timetable allocation
+ASG-0287,SCH-0269,T12365,PF6,Planned,04-Nov-2026 10:35 PM,Timetable allocation
+ASG-0288,SCH-0270,T12372,4,Planned,05/11/2026 02:45,Timetable allocation
+ASG-0289,SCH-0271,T12379,2,Planned,04/11/2026 20:50,Timetable allocation
+ASG-0290,SCH-0272,T12386,PF-6,Planned,05/11/2026 02:10,Timetable allocation
+ASG-0291,SCH-0273,T12393,P3,Planned,2026-11-05 02:10:00,Timetable allocation
+ASG-0292,SCH-0274,T12400,PF-4,Planned,2026-11-05T00:20,Timetable allocation
+ASG-0293,SCH-0275,T12407,P4,Planned,05/11/2026 06:55,Timetable allocation
+ASG-0294,SCH-0276,T12414,Platform 6,Planned,2026-11-05 06:20:00,Timetable allocation
+ASG-0295,SCH-0277,T12421,Platform 5,Planned,05/11/2026 01:20,Timetable allocation
+ASG-0296,SCH-0278,T12428,P2,Planned,2026-11-05 07:20:00,Timetable allocation
+ASG-0297,SCH-0279,T12435,plat 2,Planned,2026-11-05T02:40,Timetable allocation
+ASG-0298,SCH-0280,T12442,Platform 3,Planned,2026-11-04 22:50:00,Timetable allocation
+ASG-0299,SCH-0281,T12449,PF2,Planned,04/11/2026 20:55,Timetable allocation
+ASG-0300,SCH-0282,T12456,PF-2,Planned,2026-11-04T23:05,Timetable allocation
+ASG-0301,SCH-0283,T12463,PF-5,Planned,2026-11-04 22:35:00,Timetable allocation
+ASG-0302,SCH-0284,T12470,PF-6,Planned,2026-11-05 06:20:00,Timetable allocation
+ASG-0303,SCH-0284,T12470,P1,Change,2026-11-05 20:59:00,Late running
+ASG-0304,SCH-0285,T12477,6,Planned,2026-11-04 21:30:00,Timetable allocation
+ASG-0305,SCH-0286,T12484,P3,Planned,2026-11-04 23:45:00,Timetable allocation
+ASG-0306,SCH-0287,T12491,PF-4,Planned,2026-11-05T03:15,Timetable allocation
+ASG-0307,SCH-0288,T12498,6,Planned,2026-11-05 05:00:00,Timetable allocation
+ASG-0308,SCH-0289,T12001,P6,Planned,2026-11-05 08:15:00,Timetable allocation
+ASG-0309,SCH-0290,T12008,P3,Planned,05/11/2026 17:05,Timetable allocation
+ASG-0310,SCH-0291,T12015,Platform 3,Planned,2026-11-05 11:05:00,Timetable allocation
+ASG-0311,SCH-0291,T12015,PF-2,Change,2026-11-06 04:32:00,Operational decision
+ASG-0312,SCH-0292,T12022,PF-3,Planned,05/11/2026 17:15,Timetable allocation
+ASG-0313,SCH-0293,T12029,P2,Planned,2026-11-05 12:20:00,Timetable allocation
+ASG-0314,SCH-0293,T12029,PF-5,Change,2026-11-06T04:47,Operational decision
+ASG-0315,SCH-0294,T12036,P1,Planned,2026-11-05 17:55:00,Timetable allocation
+ASG-0316,SCH-0295,T12043,PF-4,Planned,05-Nov-2026 05:40 PM,Timetable allocation
+ASG-0317,SCH-0296,T12050,Platform 4,Planned,2026-11-05 13:50:00,Timetable allocation
+ASG-0318,SCH-0297,T12057,P3,Planned,2026-11-05 19:00:00,Timetable allocation
+ASG-0319,SCH-0298,T12064,2,Planned,2026-11-05 19:00:00,Timetable allocation
+ASG-0320,SCH-0299,T12071,PF2,Planned,2026-11-05 09:05:00,Timetable allocation
+ASG-0321,SCH-0300,T12078,plat 1,Planned,05/11/2026 09:55,Timetable allocation
+ASG-0322,SCH-0301,T12085,plat 4,Planned,2026-11-05 17:00:00,Timetable allocation
+ASG-0323,SCH-0302,T12092,PF3,Planned,05-Nov-2026 05:05 PM,Timetable allocation
+ASG-0324,SCH-0303,T12099,P4,Planned,2026-11-05T16:30,Timetable allocation
+ASG-0325,SCH-0304,T12106,PF-4,Planned,05-Nov-2026 03:40 PM,Timetable allocation
+ASG-0326,SCH-0305,T12113,PF-6,Planned,05-Nov-2026 04:40 PM,Timetable allocation
+ASG-0327,SCH-0306,T12120,P3,Planned,2026-11-05 20:50:00,Timetable allocation
+ASG-0328,SCH-0306,T12120,PF2,Change,06/11/2026 08:37,Maintenance
+ASG-0329,SCH-0307,T12127,P2,Planned,2026-11-05 17:50:00,Timetable allocation
+ASG-0330,SCH-0308,T12134,PF5,Planned,2026-11-05 10:50:00,Timetable allocation
+ASG-0331,SCH-0309,T12141,P2,Planned,05/11/2026 16:55,Timetable allocation
+ASG-0332,SCH-0310,T12148,P6,Planned,05-Nov-2026 06:55 PM,Timetable allocation
+ASG-0333,SCH-0311,T12155,plat 6,Planned,05-Nov-2026 07:00 PM,Timetable allocation
+ASG-0334,SCH-0312,T12162,PF-2,Planned,2026-11-05 14:30:00,Timetable allocation
+ASG-0335,SCH-0313,T12169,Platform 1,Planned,2026-11-05 15:30:00,Timetable allocation
+ASG-0336,SCH-0314,T12176,P1,Planned,05/11/2026 09:35,Timetable allocation
+ASG-0337,SCH-0315,T12183,plat 6,Planned,05-Nov-2026 10:40 AM,Timetable allocation
+ASG-0338,SCH-0316,T12190,plat 3,Planned,2026-11-05 16:50:00,Timetable allocation
+ASG-0339,SCH-0317,T12197,2,Planned,05-Nov-2026 12:10 PM,Timetable allocation
+ASG-0340,SCH-0318,T12204,P4,Planned,2026-11-05 16:30:00,Timetable allocation
+ASG-0341,SCH-0318,T12204,P2,Change,2026-11-06 10:12:00,Operational decision
+ASG-0342,SCH-0319,T12211,PF-5,Planned,05-Nov-2026 11:35 AM,Timetable allocation
+ASG-0343,SCH-0320,T12218,P2,Planned,2026-11-05 15:55:00,Timetable allocation
+ASG-0344,SCH-0321,T12225,P2,Planned,2026-11-05 12:00:00,Timetable allocation
+ASG-0345,SCH-0322,T12232,Platform 2,Planned,2026-11-05 13:10:00,Timetable allocation
+ASG-0346,SCH-0323,T12239,P1,Planned,2026-11-05 13:15:00,Timetable allocation
+ASG-0347,SCH-0324,T12246,P2,Planned,05-Nov-2026 11:10 PM,Timetable allocation
+ASG-0348,SCH-0325,T12253,P4,Planned,2026-11-05 16:55:00,Timetable allocation
+ASG-0349,SCH-0326,T12260,PF6,Planned,05-Nov-2026 03:35 PM,Timetable allocation
+ASG-0350,SCH-0327,T12267,P2,Planned,2026-11-05 20:50:00,Timetable allocation
+ASG-0351,SCH-0328,T12274,P2,Planned,2026-11-05 23:00:00,Timetable allocation
+ASG-0352,SCH-0329,T12281,Platform 6,Planned,2026-11-05 23:05:00,Timetable allocation
+ASG-0353,SCH-0330,T12288,6,Planned,2026-11-05 22:30:00,Timetable allocation
+ASG-0354,SCH-0331,T12295,plat 2,Planned,05/11/2026 17:45,Timetable allocation
+ASG-0355,SCH-0331,T12295,P3,Change,2026-11-06T15:11,Late running
+ASG-0356,SCH-0332,T12302,P6,Planned,06/11/2026 00:05,Timetable allocation
+ASG-0357,SCH-0333,T12309,PF-3,Planned,05/11/2026 22:10,Timetable allocation
+ASG-0358,SCH-0334,T12316,P1,Planned,2026-11-06 00:25:00,Timetable allocation
+ASG-0359,SCH-0335,T12323,P4,Planned,05-Nov-2026 06:45 PM,Timetable allocation
+ASG-0360,SCH-0336,T12330,Platform 6,Planned,2026-11-05 21:50:00,Timetable allocation
+ASG-0361,SCH-0337,T12337,PF6,Planned,06/11/2026 03:55,Timetable allocation
+ASG-0362,SCH-0338,T12344,P4,Planned,2026-11-05 18:00:00,Timetable allocation
+ASG-0363,SCH-0339,T12351,Platform 5,Planned,05/11/2026 19:05,Timetable allocation
+ASG-0364,SCH-0340,T12358,P3,Planned,06/11/2026 00:25,Timetable allocation
+ASG-0365,SCH-0341,T12365,PF-6,Planned,2026-11-05 18:35:00,Timetable allocation
+ASG-0366,SCH-0342,T12372,Platform 4,Planned,2026-11-06T01:45,Timetable allocation
+ASG-0367,SCH-0343,T12379,Platform 2,Planned,05/11/2026 22:50,Timetable allocation
+ASG-0368,SCH-0344,T12386,P6,Planned,05/11/2026 22:10,Timetable allocation
+ASG-0369,SCH-0345,T12393,Platform 3,Planned,06/11/2026 02:10,Timetable allocation
+ASG-0370,SCH-0346,T12400,plat 4,Planned,2026-11-06 06:20:00,Timetable allocation
+ASG-0371,SCH-0347,T12407,P4,Planned,2026-11-06 05:55:00,Timetable allocation
+ASG-0372,SCH-0348,T12414,P6,Planned,2026-11-06T04:20,Timetable allocation
+ASG-0373,SCH-0349,T12421,P5,Planned,05/11/2026 21:20,Timetable allocation
+ASG-0374,SCH-0350,T12428,P2,Planned,2026-11-06 03:20:00,Timetable allocation
+ASG-0375,SCH-0351,T12435,plat 2,Planned,2026-11-06 05:40:00,Timetable allocation
+ASG-0376,SCH-0352,T12442,PF-3,Planned,2026-11-06T03:50,Timetable allocation
+ASG-0377,SCH-0353,T12449,Platform 2,Planned,05-Nov-2026 09:55 PM,Timetable allocation
+ASG-0378,SCH-0354,T12456,PF-2,Planned,2026-11-06 08:05:00,Timetable allocation
+ASG-0379,SCH-0355,T12463,P5,Planned,2026-11-06 01:35:00,Timetable allocation
+ASG-0380,SCH-0356,T12470,P6,Planned,06/11/2026 02:20,Timetable allocation
+ASG-0381,SCH-0357,T12477,P6,Planned,05/11/2026 21:30,Timetable allocation
+ASG-0382,SCH-0358,T12484,P3,Planned,2026-11-06 02:45:00,Timetable allocation
+ASG-0383,SCH-0359,T12491,P4,Planned,2026-11-06 10:15:00,Timetable allocation
+ASG-0384,SCH-0360,T12498,P6,Planned,2026-11-06 11:00:00,Timetable allocation
+ASG-0385,SCH-0361,T12001,Platform 6,Planned,2026-11-06 13:15:00,Timetable allocation
+ASG-0386,SCH-0362,T12008,plat 3,Planned,2026-11-06T09:05,Timetable allocation
+ASG-0387,SCH-0363,T12015,3,Planned,2026-11-06 15:05:00,Timetable allocation
+ASG-0388,SCH-0364,T12022,P3,Planned,2026-11-06T15:15,Timetable allocation
+ASG-0389,SCH-0365,T12029,plat 2,Planned,06/11/2026 14:20,Timetable allocation
+ASG-0390,SCH-0366,T12036,P1,Planned,06-Nov-2026 03:55 PM,Timetable allocation
+ASG-0391,SCH-0367,T12043,P4,Planned,06-Nov-2026 05:40 PM,Timetable allocation
+ASG-0392,SCH-0368,T12050,P4,Planned,2026-11-06 18:50:00,Timetable allocation
+ASG-0393,SCH-0369,T12057,3,Planned,2026-11-06 16:00:00,Timetable allocation
+ASG-0394,SCH-0370,T12064,Platform 2,Planned,06/11/2026 18:00,Timetable allocation
+ASG-0395,SCH-0371,T12071,plat 2,Planned,2026-11-06T09:05,Timetable allocation
+ASG-0396,SCH-0372,T12078,P1,Planned,2026-11-06 14:55:00,Timetable allocation
+ASG-0397,SCH-0373,T12085,P4,Planned,2026-11-06 15:00:00,Timetable allocation
+ASG-0398,SCH-0374,T12092,P3,Planned,06/11/2026 14:05,Timetable allocation
+ASG-0399,SCH-0375,T12099,P4,Planned,2026-11-06 10:30:00,Timetable allocation
+ASG-0400,SCH-0376,T12106,4,Planned,2026-11-06 11:40:00,Timetable allocation
+ASG-0401,SCH-0377,T12113,plat 6,Planned,2026-11-06 13:40:00,Timetable allocation
+ASG-0402,SCH-0378,T12120,Platform 3,Planned,2026-11-06T12:50,Timetable allocation
+ASG-0403,SCH-0379,T12127,PF-2,Planned,2026-11-06T18:50,Timetable allocation
+ASG-0404,SCH-0380,T12134,P5,Planned,2026-11-06T11:50,Timetable allocation
+ASG-0405,SCH-0381,T12141,PF-2,Planned,2026-11-06 19:55:00,Timetable allocation
+ASG-0406,SCH-0382,T12148,6,Planned,2026-11-06 08:55:00,Timetable allocation
+ASG-0407,SCH-0383,T12155,Platform 6,Planned,2026-11-06 17:00:00,Timetable allocation
+ASG-0408,SCH-0383,T12155,P4,Change,2026-11-07 08:36:00,Maintenance
+ASG-0409,SCH-0384,T12162,2,Planned,06/11/2026 10:30,Timetable allocation
+ASG-0410,SCH-0385,T12169,PF-1,Planned,06/11/2026 19:30,Timetable allocation
+ASG-0411,SCH-0386,T12176,P1,Planned,2026-11-06 13:35:00,Timetable allocation
+ASG-0412,SCH-0387,T12183,P6,Planned,2026-11-06 09:40:00,Timetable allocation
+ASG-0413,SCH-0388,T12190,plat 3,Planned,2026-11-06T09:50,Timetable allocation
+ASG-0414,SCH-0389,T12197,Platform 2,Planned,2026-11-06T16:10,Timetable allocation
+ASG-0415,SCH-0390,T12204,Platform 4,Planned,06/11/2026 15:30,Timetable allocation
+ASG-0416,SCH-0391,T12211,PF5,Planned,2026-11-06 21:35:00,Timetable allocation
+ASG-0417,SCH-0392,T12218,2,Planned,2026-11-06T15:55,Timetable allocation
+ASG-0418,SCH-0393,T12225,PF-2,Planned,2026-11-06 19:00:00,Timetable allocation
+ASG-0419,SCH-0394,T12232,PF-2,Planned,06-Nov-2026 06:10 PM,Timetable allocation
+ASG-0420,SCH-0395,T12239,P1,Planned,06/11/2026 23:15,Timetable allocation
+ASG-0421,SCH-0396,T12246,PF-2,Planned,2026-11-06 20:10:00,Timetable allocation
+ASG-0422,SCH-0397,T12253,P4,Planned,2026-11-06 13:55:00,Timetable allocation
+ASG-0423,SCH-0397,T12253,PF-3,Change,2026-11-07 13:47:00,Operational decision
+ASG-0424,SCH-0398,T12260,P6,Planned,2026-11-06 14:35:00,Timetable allocation
+ASG-0425,SCH-0398,T12260,P3,Change,07/11/2026 14:09,Operational decision
+ASG-0426,SCH-0399,T12267,Platform 2,Planned,2026-11-06 22:50:00,Timetable allocation
+ASG-0427,SCH-0400,T12274,plat 2,Planned,06-Nov-2026 07:00 PM,Timetable allocation
+ASG-0428,SCH-0401,T12281,Platform 6,Planned,2026-11-07 00:05:00,Timetable allocation
+ASG-0429,SCH-0402,T12288,Platform 6,Planned,2026-11-06T16:30,Timetable allocation
+ASG-0430,SCH-0403,T12295,P2,Planned,07/11/2026 00:45,Timetable allocation
+ASG-0431,SCH-0404,T12302,P6,Planned,2026-11-06 21:05:00,Timetable allocation
+ASG-0432,SCH-0404,T12302,PF3,Change,07/11/2026 15:50,Platform occupied
+ASG-0433,SCH-0405,T12309,plat 3,Planned,2026-11-06 23:10:00,Timetable allocation
+ASG-0434,SCH-0406,T12316,P1,Planned,2026-11-06 21:25:00,Timetable allocation
+ASG-0435,SCH-0407,T12323,PF-4,Planned,2026-11-06 17:45:00,Timetable allocation
+ASG-0436,SCH-0408,T12330,PF-6,Planned,2026-11-07 04:50:00,Timetable allocation
+ASG-0437,SCH-0409,T12337,P6,Planned,2026-11-06 23:55:00,Timetable allocation
+ASG-0438,SCH-0410,T12344,plat 4,Planned,2026-11-06 23:00:00,Timetable allocation
+ASG-0439,SCH-0411,T12351,plat 5,Planned,2026-11-07 03:05:00,Timetable allocation
+ASG-0440,SCH-0411,T12351,PF-6,Change,2026-11-07 16:57:00,Maintenance
+ASG-0441,SCH-0412,T12358,P3,Planned,07-Nov-2026 05:25 AM,Timetable allocation
+ASG-0442,SCH-0413,T12365,Platform 6,Planned,2026-11-07 04:35:00,Timetable allocation
+ASG-0443,SCH-0414,T12372,PF-4,Planned,2026-11-06 23:45:00,Timetable allocation
+ASG-0444,SCH-0415,T12379,Platform 2,Planned,07/11/2026 00:50,Timetable allocation
+ASG-0445,SCH-0416,T12386,Platform 6,Planned,2026-11-07 03:10:00,Timetable allocation
+ASG-0446,SCH-0417,T12393,P3,Planned,2026-11-06 18:10:00,Timetable allocation
+ASG-0447,SCH-0418,T12400,P4,Planned,07-Nov-2026 04:20 AM,Timetable allocation
+ASG-0448,SCH-0419,T12407,P4,Planned,2026-11-07 03:55:00,Timetable allocation
+ASG-0449,SCH-0420,T12414,PF6,Planned,07/11/2026 03:20,Timetable allocation
+ASG-0450,SCH-0420,T12414,P4,Change,07-Nov-2026 06:54 PM,Platform occupied
+ASG-0451,SCH-0421,T12421,PF-5,Planned,2026-11-06T22:20,Timetable allocation
+ASG-0452,SCH-0422,T12428,Platform 2,Planned,2026-11-06 23:20:00,Timetable allocation
+ASG-0453,SCH-0423,T12435,plat 2,Planned,2026-11-06 20:40:00,Timetable allocation
+ASG-0454,SCH-0423,T12435,P1,Change,2026-11-07 19:24:00,Maintenance
+ASG-0455,SCH-0424,T12442,PF3,Planned,07/11/2026 02:50,Timetable allocation
+ASG-0456,SCH-0425,T12449,plat 2,Planned,2026-11-07 03:55:00,Timetable allocation
+ASG-0457,SCH-0426,T12456,PF-2,Planned,2026-11-06 20:05:00,Timetable allocation
+ASG-0458,SCH-0427,T12463,P5,Planned,2026-11-07 08:35:00,Timetable allocation
+ASG-0459,SCH-0428,T12470,P6,Planned,2026-11-07 04:20:00,Timetable allocation
+ASG-0460,SCH-0429,T12477,PF6,Planned,2026-11-07 00:30:00,Timetable allocation
+ASG-0461,SCH-0430,T12484,plat 3,Planned,2026-11-06 23:45:00,Timetable allocation
+ASG-0462,SCH-0431,T12491,PF-4,Planned,2026-11-07T05:15,Timetable allocation
+ASG-0463,SCH-0432,T12498,P6,Planned,2026-11-07 02:00:00,Timetable allocation
+ASG-0464,SCH-0433,T12001,P6,Planned,07/11/2026 10:15,Timetable allocation
+ASG-0465,SCH-0434,T12008,plat 3,Planned,07/11/2026 17:05,Timetable allocation
+ASG-0466,SCH-0435,T12015,Platform 3,Planned,07-Nov-2026 06:05 AM,Timetable allocation
+ASG-0467,SCH-0436,T12022,PF-3,Planned,07-Nov-2026 09:15 AM,Timetable allocation
+ASG-0468,SCH-0437,T12029,Platform 2,Planned,2026-11-07 15:20:00,Timetable allocation
+ASG-0469,SCH-0438,T12036,PF-1,Planned,2026-11-07 13:55:00,Timetable allocation
+ASG-0470,SCH-0439,T12043,PF4,Planned,2026-11-07T18:40,Timetable allocation
+ASG-0471,SCH-0440,T12050,P4,Planned,07/11/2026 12:50,Timetable allocation
+ASG-0472,SCH-0441,T12057,PF-3,Planned,07/11/2026 16:00,Timetable allocation
+ASG-0473,SCH-0442,T12064,PF-2,Planned,2026-11-07T15:00,Timetable allocation
+ASG-0474,SCH-0443,T12071,P2,Planned,2026-11-07 16:05:00,Timetable allocation
+ASG-0475,SCH-0444,T12078,P1,Planned,07/11/2026 15:55,Timetable allocation
+ASG-0476,SCH-0445,T12085,P4,Planned,2026-11-07 13:00:00,Timetable allocation
+ASG-0477,SCH-0446,T12092,P3,Planned,2026-11-07 17:05:00,Timetable allocation
+ASG-0478,SCH-0447,T12099,plat 4,Planned,2026-11-07 20:30:00,Timetable allocation
+ASG-0479,SCH-0448,T12106,P4,Planned,2026-11-07 17:40:00,Timetable allocation
+ASG-0480,SCH-0449,T12113,Platform 6,Planned,07/11/2026 08:40,Timetable allocation
+ASG-0481,SCH-0450,T12120,P3,Planned,2026-11-07 19:50:00,Timetable allocation
+ASG-0482,SCH-0451,T12127,PF-2,Planned,07/11/2026 19:50,Timetable allocation
+ASG-0483,SCH-0452,T12134,PF-5,Planned,2026-11-07 20:50:00,Timetable allocation
+ASG-0484,SCH-0453,T12141,Platform 2,Planned,2026-11-07 14:55:00,Timetable allocation
+ASG-0485,SCH-0454,T12148,P6,Planned,2026-11-07 16:55:00,Timetable allocation
+ASG-0486,SCH-0455,T12155,6,Planned,2026-11-07 11:00:00,Timetable allocation
+ASG-0487,SCH-0456,T12162,P2,Planned,07/11/2026 18:30,Timetable allocation
+ASG-0488,SCH-0457,T12169,Platform 1,Planned,2026-11-07 21:30:00,Timetable allocation
+ASG-0489,SCH-0458,T12176,Platform 1,Planned,07/11/2026 18:35,Timetable allocation
+ASG-0490,SCH-0459,T12183,P6,Planned,2026-11-07 12:40:00,Timetable allocation
+ASG-0491,SCH-0460,T12190,Platform 3,Planned,2026-11-07 14:50:00,Timetable allocation
+ASG-0492,SCH-0461,T12197,PF-2,Planned,07/11/2026 16:10,Timetable allocation
+ASG-0493,SCH-0462,T12204,PF4,Planned,2026-11-07T19:30,Timetable allocation
+ASG-0494,SCH-0463,T12211,Platform 5,Planned,07/11/2026 20:35,Timetable allocation
+ASG-0495,SCH-0464,T12218,PF-2,Planned,2026-11-07 16:55:00,Timetable allocation
+ASG-0496,SCH-0465,T12225,P2,Planned,07-Nov-2026 01:00 PM,Timetable allocation
+ASG-0497,SCH-0465,T12225,P5,Change,08/11/2026 10:30,Platform occupied
+ASG-0498,SCH-0466,T12232,plat 2,Planned,2026-11-07 12:10:00,Timetable allocation
+ASG-0499,SCH-0467,T12239,PF1,Planned,2026-11-07 13:15:00,Timetable allocation
+ASG-0500,SCH-0468,T12246,P2,Planned,07/11/2026 17:10,Timetable allocation
+ASG-0501,SCH-0469,T12253,PF4,Planned,2026-11-07T19:55,Timetable allocation
+ASG-0502,SCH-0470,T12260,PF-6,Planned,2026-11-08 00:35:00,Timetable allocation
+ASG-0503,SCH-0471,T12267,PF-2,Planned,2026-11-07 21:50:00,Timetable allocation
+ASG-0504,SCH-0472,T12274,P2,Planned,2026-11-07 18:00:00,Timetable allocation
+ASG-0505,SCH-0473,T12281,P6,Planned,2026-11-08 00:05:00,Timetable allocation
+ASG-0506,SCH-0474,T12288,P6,Planned,07/11/2026 22:30,Timetable allocation
+ASG-0507,SCH-0475,T12295,Platform 2,Planned,07/11/2026 15:45,Timetable allocation
+ASG-0508,SCH-0476,T12302,plat 6,Planned,07-Nov-2026 11:05 PM,Timetable allocation
+ASG-0509,SCH-0477,T12309,Platform 3,Planned,07/11/2026 20:10,Timetable allocation
+ASG-0510,SCH-0478,T12316,P1,Planned,2026-11-08 03:25:00,Timetable allocation
+ASG-0511,SCH-0479,T12323,Platform 4,Planned,07/11/2026 21:45,Timetable allocation
+ASG-0512,SCH-0480,T12330,6,Planned,2026-11-07 18:50:00,Timetable allocation
+ASG-0513,SCH-0481,T12337,Platform 6,Planned,07/11/2026 17:55,Timetable allocation
+ASG-0514,SCH-0482,T12344,PF-4,Planned,2026-11-08 02:00:00,Timetable allocation
+ASG-0515,SCH-0483,T12351,Platform 5,Planned,2026-11-08 02:05:00,Timetable allocation
+ASG-0516,SCH-0484,T12358,P3,Planned,2026-11-07 21:25:00,Timetable allocation
+ASG-0517,SCH-0485,T12365,Platform 6,Planned,2026-11-08 03:35:00,Timetable allocation
+ASG-0518,SCH-0486,T12372,Platform 4,Planned,2026-11-08 03:45:00,Timetable allocation
+ASG-0519,SCH-0487,T12379,PF-2,Planned,07-Nov-2026 07:50 PM,Timetable allocation
+ASG-0520,SCH-0488,T12386,Platform 6,Planned,2026-11-07T23:10,Timetable allocation
+ASG-0521,SCH-0489,T12393,3,Planned,2026-11-07 19:10:00,Timetable allocation
+ASG-0522,SCH-0490,T12400,PF-4,Planned,2026-11-07 23:20:00,Timetable allocation
+ASG-0523,SCH-0491,T12407,PF-4,Planned,2026-11-07 21:55:00,Timetable allocation
+ASG-0524,SCH-0491,T12407,PF-1,Change,08/11/2026 18:15,Late running
+ASG-0525,SCH-0492,T12414,P6,Planned,07-Nov-2026 10:20 PM,Timetable allocation
+ASG-0526,SCH-0492,T12414,P2,Change,2026-11-08 19:06:00,Late running
+ASG-0527,SCH-0493,T12421,P5,Planned,2026-11-08 05:20:00,Timetable allocation
+ASG-0528,SCH-0494,T12428,PF2,Planned,2026-11-08 04:20:00,Timetable allocation
+ASG-0529,SCH-0495,T12435,P2,Planned,2026-11-08T06:40,Timetable allocation
+ASG-0530,SCH-0495,T12435,plat 5,Change,2026-11-08T19:10,Platform occupied
+ASG-0531,SCH-0496,T12442,P3,Planned,2026-11-08 05:50:00,Timetable allocation
+ASG-0532,SCH-0497,T12449,P2,Planned,08/11/2026 03:55,Timetable allocation
+ASG-0533,SCH-0497,T12449,P1,Change,2026-11-08 19:20:00,Late running
+ASG-0534,SCH-0498,T12456,PF-2,Planned,2026-11-08 04:05:00,Timetable allocation
+ASG-0535,SCH-0499,T12463,Platform 5,Planned,2026-11-08 00:35:00,Timetable allocation
+ASG-0536,SCH-0500,T12470,PF6,Planned,08/11/2026 06:20,Timetable allocation
+ASG-0537,SCH-0501,T12477,plat 6,Planned,08/11/2026 03:30,Timetable allocation
+ASG-0538,SCH-0502,T12484,plat 3,Planned,2026-11-08 01:45:00,Timetable allocation
+ASG-0539,SCH-0503,T12491,Platform 4,Planned,2026-11-08 07:15:00,Timetable allocation
+ASG-0540,SCH-0504,T12498,plat 6,Planned,2026-11-08 08:00:00,Timetable allocation

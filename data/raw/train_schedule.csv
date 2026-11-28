@@ -1,0 +1,508 @@
+schedule_id,train_id,train_name,train_type,station_name,service_date,scheduled_arrival,scheduled_departure,scheduled_platform
+SCH-0001,T12001,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-02,04:15,04:16,PF-6
+SCH-0002,T12008,Market Town Passenger,Passenger,DEVL Central (Simulated),2026-11-02,05:05,05:09,Platform 3
+SCH-0003,T12015,Northern Star,Express,DEVL Central (Simulated),2026-11-02,05:05,05:15,Platform 3
+SCH-0004,T12022,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-02,05:15,05:21,PF-3
+SCH-0005,T12029,Capital Link,Express,DEVL Central (Simulated),2026-11-02,05:20,05:29,P2
+SCH-0006,T12036,Coastal Express,Express,DEVL Central (Simulated),2026-11-02,05:55,06:00,plat 1
+SCH-0007,T12043,Ring Local,Suburban,DEVL Central (Simulated),2026-11-02,06:40,06:43,Platform 4
+SCH-0008,T12050,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-02,06:50,06:56,P4
+SCH-0009,T12057,Coastal Express,Express,DEVL Central (Simulated),2026-11-02,07:00,07:10,Platform 3
+SCH-0010,T12064,Northern Star,Express,DEVL Central (Simulated),2026-11-02,07:00,07:10,P2
+SCH-0011,T12071,Deccan Arrow,Express,DEVL Central (Simulated),2026-11-02,07:05,07:11,P2
+SCH-0012,T12078,Northern Star,Express,DEVL Central (Simulated),2026-11-02,07:55,08:04,1
+SCH-0013,T12085,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-02,08:00,08:05,P4
+SCH-0014,T12092,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-02,08:05,08:09,P3
+SCH-0015,T12099,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-02,08:30,08:33,PF-4
+SCH-0016,T12106,Ring Local,Suburban,DEVL Central (Simulated),2026-11-02,08:40,08:41,4
+SCH-0017,T12113,Cement Freight,Freight,DEVL Central (Simulated),2026-11-02,08:40,08:53,plat 6
+SCH-0018,T12120,Hill Queen Express,Express,DEVL Central (Simulated),2026-11-02,08:50,08:55,3
+SCH-0019,T12127,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-02,08:50,08:54,P2
+SCH-0020,T12134,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-02,08:50,08:51,plat 5
+SCH-0021,T12141,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-02,08:55,09:01,PF2
+SCH-0022,T12148,Coal Freight,Freight,DEVL Central (Simulated),2026-11-02,08:55,09:09,Platform 6
+SCH-0023,T12155,Cement Freight,Freight,DEVL Central (Simulated),2026-11-02,09:00,09:17,plat 6
+SCH-0024,T12162,Sunrise Express,Express,DEVL Central (Simulated),2026-11-02,09:30,09:35,PF-2
+SCH-0025,T12169,Sunrise Express,Express,DEVL Central (Simulated),2026-11-02,09:30,09:39,P1
+SCH-0026,T12176,Coastal Express,Express,DEVL Central (Simulated),2026-11-02,09:35,09:41,Platform 1
+SCH-0027,T12183,Cement Freight,Freight,DEVL Central (Simulated),2026-11-02,09:40,09:51,P6
+SCH-0028,T12190,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-02,09:50,09:56,P3
+SCH-0029,T12197,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-02,10:10,10:16,plat 2
+SCH-0030,T12204,Harbour Local,Suburban,DEVL Central (Simulated),2026-11-02,10:30,10:31,P4
+SCH-0031,T12211,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-02,10:35,10:37,PF-5
+SCH-0032,T12218,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-02,10:55,10:58,Platform 2
+SCH-0033,T12225,Rural Link Passenger,Passenger,DEVL Central (Simulated),2026-11-02,11:00,11:03,PF-2
+SCH-0034,T12232,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-02,11:10,11:16,P2
+SCH-0035,T12239,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-02,11:15,11:21,Platform 1
+SCH-0036,T12246,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-02,12:10,12:13,PF-2
+SCH-0037,T12253,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-02,13:55,13:56,PF-4
+SCH-0038,T12260,Coal Freight,Freight,DEVL Central (Simulated),2026-11-02,14:35,14:47,P6
+SCH-0039,T12267,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-02,14:50,14:56,2
+SCH-0040,T12274,Coastal Express,Express,DEVL Central (Simulated),2026-11-02,15:00,15:08,PF-2
+SCH-0041,T12281,Grain Freight,Freight,DEVL Central (Simulated),2026-11-02,15:05,15:19,P6
+SCH-0042,T12288,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-02,15:30,15:33,PF-6
+SCH-0043,T12295,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-02,15:45,15:50,Platform 2
+SCH-0044,T12302,Container Freight,Freight,DEVL Central (Simulated),2026-11-02,16:05,16:20,PF6
+SCH-0045,T12309,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-02,16:10,16:19,Platform 3
+SCH-0046,T12316,Hill Queen Express,Express,DEVL Central (Simulated),2026-11-02,16:25,16:31,P1
+SCH-0047,T12323,Harbour Local,Suburban,DEVL Central (Simulated),2026-11-02,16:45,16:47,plat 4
+SCH-0048,T12330,Coal Freight,Freight,DEVL Central (Simulated),2026-11-02,16:50,17:09,plat 6
+SCH-0049,T12337,Ring Local,Suburban,DEVL Central (Simulated),2026-11-02,16:55,16:58,PF-6
+SCH-0050,T12344,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-02,17:00,17:02,P4
+SCH-0051,T12351,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-02,17:05,17:06,P5
+SCH-0052,T12358,Rural Link Passenger,Passenger,DEVL Central (Simulated),2026-11-02,17:25,17:31,plat 3
+SCH-0053,T12365,Container Freight,Freight,DEVL Central (Simulated),2026-11-02,17:35,17:45,PF-6
+SCH-0054,T12372,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-02,17:45,17:46,P4
+SCH-0055,T12379,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-02,17:50,17:55,P2
+SCH-0056,T12386,Container Freight,Freight,DEVL Central (Simulated),2026-11-02,18:10,18:23,P6
+SCH-0057,T12393,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-02,18:10,18:19,PF3
+SCH-0058,T12400,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-02,18:20,18:23,PF-4
+SCH-0059,T12407,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-02,18:55,18:58,4
+SCH-0060,T12414,Coal Freight,Freight,DEVL Central (Simulated),2026-11-02,19:20,19:34,PF-6
+SCH-0061,T12421,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-02,19:20,19:21,Platform 5
+SCH-0062,T12428,Sunrise Express,Express,DEVL Central (Simulated),2026-11-02,19:20,19:30,plat 2
+SCH-0063,T12435,Northern Star,Express,DEVL Central (Simulated),2026-11-02,19:40,19:49,PF2
+SCH-0064,T12442,Coastal Express,Express,DEVL Central (Simulated),2026-11-02,19:50,19:55,PF-3
+SCH-0065,T12449,Rural Link Passenger,Passenger,DEVL Central (Simulated),2026-11-02,19:55,19:58,PF-2
+SCH-0066,T12456,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-02,20:05,20:10,PF-2
+SCH-0067,T12463,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-02,20:35,20:38,P5
+SCH-0068,T12470,City Local,Suburban,DEVL Central (Simulated),2026-11-02,21:20,21:21,P6
+SCH-0069,T12477,Container Freight,Freight,DEVL Central (Simulated),2026-11-02,21:30,21:45,Platform 6
+SCH-0070,T12484,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-02,21:45,21:50,PF-3
+SCH-0071,T12491,City Local,Suburban,DEVL Central (Simulated),2026-11-02,22:15,22:17,PF4
+SCH-0072,T12498,City Local,Suburban,DEVL Central (Simulated),2026-11-02,23:00,23:02,PF-6
+SCH-0073,T12001,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-03,04:15,04:16,P6
+SCH-0074,T12008,Market Town Passenger,Passenger,DEVL Central (Simulated),2026-11-03,05:05,05:09,Platform 3
+SCH-0075,T12015,Northern Star,Express,DEVL Central (Simulated),2026-11-03,05:05,05:15,P3
+SCH-0076,T12022,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-03,05:15,05:21,P3
+SCH-0077,T12029,Capital Link,Express,DEVL Central (Simulated),2026-11-03,05:20,05:29,plat 2
+SCH-0078,T12036,Coastal Express,Express,DEVL Central (Simulated),2026-11-03,05:55,06:00,PF1
+SCH-0079,T12043,Ring Local,Suburban,DEVL Central (Simulated),2026-11-03,06:40,06:43,P4
+SCH-0080,T12050,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-03,06:50,06:56,PF4
+SCH-0081,T12057,Coastal Express,Express,DEVL Central (Simulated),2026-11-03,07:00,07:10,P3
+SCH-0082,T12064,Northern Star,Express,DEVL Central (Simulated),2026-11-03,07:00,07:10,PF-2
+SCH-0083,T12071,Deccan Arrow,Express,DEVL Central (Simulated),2026-11-03,07:05,07:11,P2
+SCH-0084,T12078,Northern Star,Express,DEVL Central (Simulated),2026-11-03,07:55,08:04,1
+SCH-0085,T12085,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-03,08:00,08:05,Platform 4
+SCH-0086,T12092,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-03,08:05,08:09,P3
+SCH-0087,T12099,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-03,08:30,08:33,PF4
+SCH-0088,T12106,Ring Local,Suburban,DEVL Central (Simulated),2026-11-03,08:40,08:41,P4
+SCH-0089,T12113,Cement Freight,Freight,DEVL Central (Simulated),2026-11-03,08:40,08:53,Platform 6
+SCH-0090,T12120,Hill Queen Express,Express,DEVL Central (Simulated),2026-11-03,08:50,08:55,P3
+SCH-0091,T12127,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-03,08:50,08:54,Platform 2
+SCH-0092,T12134,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-03,08:50,08:51,PF-5
+SCH-0093,T12141,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-03,08:55,09:01,PF-2
+SCH-0094,T12148,Coal Freight,Freight,DEVL Central (Simulated),2026-11-03,08:55,09:09,P6
+SCH-0095,T12155,Cement Freight,Freight,DEVL Central (Simulated),2026-11-03,09:00,09:17,P6
+SCH-0096,T12162,Sunrise Express,Express,DEVL Central (Simulated),2026-11-03,09:30,09:35,P2
+SCH-0097,T12169,Sunrise Express,Express,DEVL Central (Simulated),2026-11-03,09:30,09:39,P1
+SCH-0098,T12176,Coastal Express,Express,DEVL Central (Simulated),2026-11-03,09:35,09:41,Platform 1
+SCH-0099,T12183,Cement Freight,Freight,DEVL Central (Simulated),2026-11-03,09:40,09:51,P6
+SCH-0100,T12190,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-03,09:50,09:56,Platform 3
+SCH-0101,T12197,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-03,10:10,10:16,P2
+SCH-0102,T12204,Harbour Local,Suburban,DEVL Central (Simulated),2026-11-03,10:30,10:31,PF-4
+SCH-0103,T12211,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-03,10:35,10:37,P5
+SCH-0104,T12218,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-03,10:55,10:58,P2
+SCH-0105,T12225,Rural Link Passenger,Passenger,DEVL Central (Simulated),2026-11-03,11:00,11:03,PF2
+SCH-0106,T12232,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-03,11:10,11:16,P2
+SCH-0107,T12239,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-03,11:15,11:21,P1
+SCH-0108,T12246,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-03,12:10,12:13,P2
+SCH-0109,T12253,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-03,13:55,13:56,P4
+SCH-0110,T12260,Coal Freight,Freight,DEVL Central (Simulated),2026-11-03,14:35,14:47,P6
+SCH-0111,T12267,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-03,14:50,14:56,P2
+SCH-0112,T12274,Coastal Express,Express,DEVL Central (Simulated),2026-11-03,15:00,15:08,plat 2
+SCH-0113,T12281,Grain Freight,Freight,DEVL Central (Simulated),2026-11-03,15:05,15:19,PF6
+SCH-0114,T12288,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-03,15:30,15:33,Platform 6
+SCH-0115,T12295,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-03,15:45,15:50,P2
+SCH-0116,T12302,Container Freight,Freight,DEVL Central (Simulated),2026-11-03,16:05,16:20,Platform 6
+SCH-0117,T12309,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-03,16:10,16:19,P3
+SCH-0118,T12316,Hill Queen Express,Express,DEVL Central (Simulated),2026-11-03,16:25,16:31,Platform 1
+SCH-0119,T12323,Harbour Local,Suburban,DEVL Central (Simulated),2026-11-03,16:45,16:47,plat 4
+SCH-0120,T12330,Coal Freight,Freight,DEVL Central (Simulated),2026-11-03,16:50,17:09,P6
+SCH-0121,T12337,Ring Local,Suburban,DEVL Central (Simulated),2026-11-03,16:55,16:58,PF-6
+SCH-0122,T12344,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-03,17:00,17:02,PF-4
+SCH-0123,T12351,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-03,17:05,17:06,PF-5
+SCH-0124,T12358,Rural Link Passenger,Passenger,DEVL Central (Simulated),2026-11-03,17:25,17:31,P3
+SCH-0125,T12365,Container Freight,Freight,DEVL Central (Simulated),2026-11-03,17:35,17:45,plat 6
+SCH-0126,T12372,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-03,17:45,17:46,Platform 4
+SCH-0127,T12379,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-03,17:50,17:55,Platform 2
+SCH-0128,T12386,Container Freight,Freight,DEVL Central (Simulated),2026-11-03,18:10,18:23,PF6
+SCH-0129,T12393,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-03,18:10,18:19,PF-3
+SCH-0130,T12400,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-03,18:20,18:23,P4
+SCH-0131,T12407,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-03,18:55,18:58,PF4
+SCH-0132,T12414,Coal Freight,Freight,DEVL Central (Simulated),2026-11-03,19:20,19:34,P6
+SCH-0133,T12421,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-03,19:20,19:21,Platform 5
+SCH-0134,T12428,Sunrise Express,Express,DEVL Central (Simulated),2026-11-03,19:20,19:30,plat 2
+SCH-0135,T12435,Northern Star,Express,DEVL Central (Simulated),2026-11-03,19:40,19:49,plat 2
+SCH-0136,T12442,Coastal Express,Express,DEVL Central (Simulated),2026-11-03,19:50,19:55,3
+SCH-0137,T12449,Rural Link Passenger,Passenger,DEVL Central (Simulated),2026-11-03,19:55,19:58,Platform 2
+SCH-0138,T12456,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-03,20:05,20:10,Platform 2
+SCH-0139,T12463,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-03,20:35,20:38,plat 5
+SCH-0140,T12470,City Local,Suburban,DEVL Central (Simulated),2026-11-03,21:20,21:21,PF-6
+SCH-0141,T12477,Container Freight,Freight,DEVL Central (Simulated),2026-11-03,21:30,21:45,plat 6
+SCH-0142,T12484,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-03,21:45,21:50,Platform 3
+SCH-0143,T12491,City Local,Suburban,DEVL Central (Simulated),2026-11-03,22:15,22:17,Platform 4
+SCH-0144,T12498,City Local,Suburban,DEVL Central (Simulated),2026-11-03,23:00,23:02,P6
+SCH-0145,T12001,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-04,04:15,04:16,P6
+SCH-0146,T12008,Market Town Passenger,Passenger,DEVL Central (Simulated),2026-11-04,05:05,05:09,PF-3
+SCH-0147,T12015,Northern Star,Express,DEVL Central (Simulated),2026-11-04,05:05,05:15,PF-3
+SCH-0148,T12022,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-04,05:15,05:21,Platform 3
+SCH-0149,T12029,Capital Link,Express,DEVL Central (Simulated),2026-11-04,05:20,05:29,PF-2
+SCH-0150,T12036,Coastal Express,Express,DEVL Central (Simulated),2026-11-04,05:55,06:00,P1
+SCH-0151,T12043,Ring Local,Suburban,DEVL Central (Simulated),2026-11-04,06:40,06:43,4
+SCH-0152,T12050,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-04,06:50,06:56,Platform 4
+SCH-0153,T12057,Coastal Express,Express,DEVL Central (Simulated),2026-11-04,07:00,07:10,Platform 3
+SCH-0154,T12064,Northern Star,Express,DEVL Central (Simulated),2026-11-04,07:00,07:10,PF2
+SCH-0155,T12071,Deccan Arrow,Express,DEVL Central (Simulated),2026-11-04,07:05,07:11,Platform 2
+SCH-0156,T12078,Northern Star,Express,DEVL Central (Simulated),2026-11-04,07:55,08:04,Platform 1
+SCH-0157,T12085,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-04,08:00,08:05,P4
+SCH-0158,T12092,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-04,08:05,08:09,PF-3
+SCH-0159,T12099,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-04,08:30,08:33,P4
+SCH-0160,T12106,Ring Local,Suburban,DEVL Central (Simulated),2026-11-04,08:40,08:41,P4
+SCH-0161,T12113,Cement Freight,Freight,DEVL Central (Simulated),2026-11-04,08:40,08:53,PF-6
+SCH-0162,T12120,Hill Queen Express,Express,DEVL Central (Simulated),2026-11-04,08:50,08:55,P3
+SCH-0163,T12127,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-04,08:50,08:54,P2
+SCH-0164,T12134,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-04,08:50,08:51,P5
+SCH-0165,T12141,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-04,08:55,09:01,PF-2
+SCH-0166,T12148,Coal Freight,Freight,DEVL Central (Simulated),2026-11-04,08:55,09:09,P6
+SCH-0167,T12155,Cement Freight,Freight,DEVL Central (Simulated),2026-11-04,09:00,09:17,P6
+SCH-0168,T12162,Sunrise Express,Express,DEVL Central (Simulated),2026-11-04,09:30,09:35,PF2
+SCH-0169,T12169,Sunrise Express,Express,DEVL Central (Simulated),2026-11-04,09:30,09:39,PF1
+SCH-0170,T12176,Coastal Express,Express,DEVL Central (Simulated),2026-11-04,09:35,09:41,P1
+SCH-0171,T12183,Cement Freight,Freight,DEVL Central (Simulated),2026-11-04,09:40,09:51,P6
+SCH-0172,T12190,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-04,09:50,09:56,PF3
+SCH-0173,T12197,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-04,10:10,10:16,P2
+SCH-0174,T12204,Harbour Local,Suburban,DEVL Central (Simulated),2026-11-04,10:30,10:31,Platform 4
+SCH-0175,T12211,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-04,10:35,10:37,P5
+SCH-0176,T12218,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-04,10:55,10:58,P2
+SCH-0177,T12225,Rural Link Passenger,Passenger,DEVL Central (Simulated),2026-11-04,11:00,11:03,P2
+SCH-0178,T12232,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-04,11:10,11:16,2
+SCH-0179,T12239,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-04,11:15,11:21,PF1
+SCH-0180,T12246,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-04,12:10,12:13,P2
+SCH-0181,T12253,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-04,13:55,13:56,PF-4
+SCH-0182,T12260,Coal Freight,Freight,DEVL Central (Simulated),2026-11-04,14:35,14:47,PF-6
+SCH-0183,T12267,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-04,14:50,14:56,Platform 2
+SCH-0184,T12274,Coastal Express,Express,DEVL Central (Simulated),2026-11-04,15:00,15:08,Platform 2
+SCH-0185,T12281,Grain Freight,Freight,DEVL Central (Simulated),2026-11-04,15:05,15:19,PF-6
+SCH-0186,T12288,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-04,15:30,15:33,P6
+SCH-0187,T12295,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-04,15:45,15:50,plat 2
+SCH-0188,T12302,Container Freight,Freight,DEVL Central (Simulated),2026-11-04,16:05,16:20,P6
+SCH-0189,T12309,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-04,16:10,16:19,P3
+SCH-0190,T12316,Hill Queen Express,Express,DEVL Central (Simulated),2026-11-04,16:25,16:31,plat 1
+SCH-0191,T12323,Harbour Local,Suburban,DEVL Central (Simulated),2026-11-04,16:45,16:47,P4
+SCH-0192,T12330,Coal Freight,Freight,DEVL Central (Simulated),2026-11-04,16:50,17:09,P6
+SCH-0193,T12337,Ring Local,Suburban,DEVL Central (Simulated),2026-11-04,16:55,16:58,P6
+SCH-0194,T12344,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-04,17:00,17:02,P4
+SCH-0195,T12351,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-04,17:05,17:06,Platform 5
+SCH-0196,T12358,Rural Link Passenger,Passenger,DEVL Central (Simulated),2026-11-04,17:25,17:31,Platform 3
+SCH-0197,T12365,Container Freight,Freight,DEVL Central (Simulated),2026-11-04,17:35,17:45,Platform 6
+SCH-0198,T12372,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-04,17:45,17:46,PF-4
+SCH-0199,T12379,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-04,17:50,17:55,PF-2
+SCH-0200,T12386,Container Freight,Freight,DEVL Central (Simulated),2026-11-04,18:10,18:23,P6
+SCH-0201,T12393,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-04,18:10,18:19,plat 3
+SCH-0202,T12400,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-04,18:20,18:23,P4
+SCH-0203,T12407,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-04,18:55,18:58,P4
+SCH-0204,T12414,Coal Freight,Freight,DEVL Central (Simulated),2026-11-04,19:20,19:34,Platform 6
+SCH-0205,T12421,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-04,19:20,19:21,P5
+SCH-0206,T12428,Sunrise Express,Express,DEVL Central (Simulated),2026-11-04,19:20,19:30,P2
+SCH-0207,T12435,Northern Star,Express,DEVL Central (Simulated),2026-11-04,19:40,19:49,P2
+SCH-0208,T12442,Coastal Express,Express,DEVL Central (Simulated),2026-11-04,19:50,19:55,plat 3
+SCH-0209,T12449,Rural Link Passenger,Passenger,DEVL Central (Simulated),2026-11-04,19:55,19:58,P2
+SCH-0210,T12456,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-04,20:05,20:10,P2
+SCH-0211,T12463,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-04,20:35,20:38,PF-5
+SCH-0212,T12470,City Local,Suburban,DEVL Central (Simulated),2026-11-04,21:20,21:21,P6
+SCH-0213,T12477,Container Freight,Freight,DEVL Central (Simulated),2026-11-04,21:30,21:45,P6
+SCH-0214,T12484,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-04,21:45,21:50,PF-3
+SCH-0215,T12491,City Local,Suburban,DEVL Central (Simulated),2026-11-04,22:15,22:17,PF-4
+SCH-0216,T12498,City Local,Suburban,DEVL Central (Simulated),2026-11-04,23:00,23:02,plat 6
+SCH-0217,T12001,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-05,04:15,04:16,6
+SCH-0218,T12008,Market Town Passenger,Passenger,DEVL Central (Simulated),2026-11-05,05:05,05:09,PF-3
+SCH-0219,T12015,Northern Star,Express,DEVL Central (Simulated),2026-11-05,05:05,05:15,P3
+SCH-0220,T12022,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-05,05:15,05:21,P3
+SCH-0221,T12029,Capital Link,Express,DEVL Central (Simulated),2026-11-05,05:20,05:29,PF2
+SCH-0222,T12036,Coastal Express,Express,DEVL Central (Simulated),2026-11-05,05:55,06:00,P1
+SCH-0223,T12043,Ring Local,Suburban,DEVL Central (Simulated),2026-11-05,06:40,06:43,plat 4
+SCH-0224,T12050,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-05,06:50,06:56,P4
+SCH-0225,T12057,Coastal Express,Express,DEVL Central (Simulated),2026-11-05,07:00,07:10,P3
+SCH-0226,T12064,Northern Star,Express,DEVL Central (Simulated),2026-11-05,07:00,07:10,P2
+SCH-0227,T12071,Deccan Arrow,Express,DEVL Central (Simulated),2026-11-05,07:05,07:11,P2
+SCH-0228,T12078,Northern Star,Express,DEVL Central (Simulated),2026-11-05,07:55,08:04,P1
+SCH-0229,T12085,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-05,08:00,08:05,P4
+SCH-0230,T12092,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-05,08:05,08:09,Platform 3
+SCH-0231,T12099,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-05,08:30,08:33,PF-4
+SCH-0232,T12106,Ring Local,Suburban,DEVL Central (Simulated),2026-11-05,08:40,08:41,P4
+SCH-0233,T12113,Cement Freight,Freight,DEVL Central (Simulated),2026-11-05,08:40,08:53,P6
+SCH-0234,T12120,Hill Queen Express,Express,DEVL Central (Simulated),2026-11-05,08:50,08:55,P3
+SCH-0235,T12127,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-05,08:50,08:54,P2
+SCH-0236,T12134,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-05,08:50,08:51,P5
+SCH-0237,T12141,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-05,08:55,09:01,P2
+SCH-0238,T12148,Coal Freight,Freight,DEVL Central (Simulated),2026-11-05,08:55,09:09,PF-6
+SCH-0239,T12155,Cement Freight,Freight,DEVL Central (Simulated),2026-11-05,09:00,09:17,P6
+SCH-0240,T12162,Sunrise Express,Express,DEVL Central (Simulated),2026-11-05,09:30,09:35,Platform 2
+SCH-0241,T12169,Sunrise Express,Express,DEVL Central (Simulated),2026-11-05,09:30,09:39,PF-1
+SCH-0242,T12176,Coastal Express,Express,DEVL Central (Simulated),2026-11-05,09:35,09:41,PF1
+SCH-0243,T12183,Cement Freight,Freight,DEVL Central (Simulated),2026-11-05,09:40,09:51,P6
+SCH-0244,T12190,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-05,09:50,09:56,Platform 3
+SCH-0245,T12197,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-05,10:10,10:16,2
+SCH-0246,T12204,Harbour Local,Suburban,DEVL Central (Simulated),2026-11-05,10:30,10:31,PF-4
+SCH-0247,T12211,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-05,10:35,10:37,P5
+SCH-0248,T12218,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-05,10:55,10:58,P2
+SCH-0249,T12225,Rural Link Passenger,Passenger,DEVL Central (Simulated),2026-11-05,11:00,11:03,P2
+SCH-0250,T12232,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-05,11:10,11:16,P2
+SCH-0251,T12239,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-05,11:15,11:21,P1
+SCH-0252,T12246,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-05,12:10,12:13,plat 2
+SCH-0253,T12253,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-05,13:55,13:56,P4
+SCH-0254,T12260,Coal Freight,Freight,DEVL Central (Simulated),2026-11-05,14:35,14:47,P6
+SCH-0255,T12267,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-05,14:50,14:56,P2
+SCH-0256,T12274,Coastal Express,Express,DEVL Central (Simulated),2026-11-05,15:00,15:08,P2
+SCH-0257,T12281,Grain Freight,Freight,DEVL Central (Simulated),2026-11-05,15:05,15:19,P6
+SCH-0258,T12288,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-05,15:30,15:33,PF6
+SCH-0259,T12295,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-05,15:45,15:50,Platform 2
+SCH-0260,T12302,Container Freight,Freight,DEVL Central (Simulated),2026-11-05,16:05,16:20,plat 6
+SCH-0261,T12309,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-05,16:10,16:19,P3
+SCH-0262,T12316,Hill Queen Express,Express,DEVL Central (Simulated),2026-11-05,16:25,16:31,Platform 1
+SCH-0263,T12323,Harbour Local,Suburban,DEVL Central (Simulated),2026-11-05,16:45,16:47,Platform 4
+SCH-0264,T12330,Coal Freight,Freight,DEVL Central (Simulated),2026-11-05,16:50,17:09,P6
+SCH-0265,T12337,Ring Local,Suburban,DEVL Central (Simulated),2026-11-05,16:55,16:58,Platform 6
+SCH-0266,T12344,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-05,17:00,17:02,PF4
+SCH-0267,T12351,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-05,17:05,17:06,plat 5
+SCH-0268,T12358,Rural Link Passenger,Passenger,DEVL Central (Simulated),2026-11-05,17:25,17:31,plat 3
+SCH-0269,T12365,Container Freight,Freight,DEVL Central (Simulated),2026-11-05,17:35,17:45,PF-6
+SCH-0270,T12372,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-05,17:45,17:46,P4
+SCH-0271,T12379,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-05,17:50,17:55,PF2
+SCH-0272,T12386,Container Freight,Freight,DEVL Central (Simulated),2026-11-05,18:10,18:23,6
+SCH-0273,T12393,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-05,18:10,18:19,P3
+SCH-0274,T12400,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-05,18:20,18:23,PF-4
+SCH-0275,T12407,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-05,18:55,18:58,Platform 4
+SCH-0276,T12414,Coal Freight,Freight,DEVL Central (Simulated),2026-11-05,19:20,19:34,plat 6
+SCH-0277,T12421,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-05,19:20,19:21,plat 5
+SCH-0278,T12428,Sunrise Express,Express,DEVL Central (Simulated),2026-11-05,19:20,19:30,P2
+SCH-0279,T12435,Northern Star,Express,DEVL Central (Simulated),2026-11-05,19:40,19:49,PF-2
+SCH-0280,T12442,Coastal Express,Express,DEVL Central (Simulated),2026-11-05,19:50,19:55,PF-3
+SCH-0281,T12449,Rural Link Passenger,Passenger,DEVL Central (Simulated),2026-11-05,19:55,19:58,P2
+SCH-0282,T12456,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-05,20:05,20:10,PF-2
+SCH-0283,T12463,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-05,20:35,20:38,PF-5
+SCH-0284,T12470,City Local,Suburban,DEVL Central (Simulated),2026-11-05,21:20,21:21,PF6
+SCH-0285,T12477,Container Freight,Freight,DEVL Central (Simulated),2026-11-05,21:30,21:45,plat 6
+SCH-0286,T12484,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-05,21:45,21:50,Platform 3
+SCH-0287,T12491,City Local,Suburban,DEVL Central (Simulated),2026-11-05,22:15,22:17,PF-4
+SCH-0288,T12498,City Local,Suburban,DEVL Central (Simulated),2026-11-05,23:00,23:02,PF6
+SCH-0289,T12001,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-06,04:15,04:16,PF6
+SCH-0290,T12008,Market Town Passenger,Passenger,DEVL Central (Simulated),2026-11-06,05:05,05:09,Platform 3
+SCH-0291,T12015,Northern Star,Express,DEVL Central (Simulated),2026-11-06,05:05,05:15,P3
+SCH-0292,T12022,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-06,05:15,05:21,Platform 3
+SCH-0293,T12029,Capital Link,Express,DEVL Central (Simulated),2026-11-06,05:20,05:29,PF-2
+SCH-0294,T12036,Coastal Express,Express,DEVL Central (Simulated),2026-11-06,05:55,06:00,P1
+SCH-0295,T12043,Ring Local,Suburban,DEVL Central (Simulated),2026-11-06,06:40,06:43,plat 4
+SCH-0296,T12050,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-06,06:50,06:56,P4
+SCH-0297,T12057,Coastal Express,Express,DEVL Central (Simulated),2026-11-06,07:00,07:10,PF-3
+SCH-0298,T12064,Northern Star,Express,DEVL Central (Simulated),2026-11-06,07:00,07:10,P2
+SCH-0299,T12071,Deccan Arrow,Express,DEVL Central (Simulated),2026-11-06,07:05,07:11,PF2
+SCH-0300,T12078,Northern Star,Express,DEVL Central (Simulated),2026-11-06,07:55,08:04,PF-1
+SCH-0301,T12085,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-06,08:00,08:05,Platform 4
+SCH-0302,T12092,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-06,08:05,08:09,P3
+SCH-0303,T12099,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-06,08:30,08:33,PF4
+SCH-0304,T12106,Ring Local,Suburban,DEVL Central (Simulated),2026-11-06,08:40,08:41,P4
+SCH-0305,T12113,Cement Freight,Freight,DEVL Central (Simulated),2026-11-06,08:40,08:53,Platform 6
+SCH-0306,T12120,Hill Queen Express,Express,DEVL Central (Simulated),2026-11-06,08:50,08:55,PF-3
+SCH-0307,T12127,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-06,08:50,08:54,Platform 2
+SCH-0308,T12134,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-06,08:50,08:51,PF-5
+SCH-0309,T12141,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-06,08:55,09:01,P2
+SCH-0310,T12148,Coal Freight,Freight,DEVL Central (Simulated),2026-11-06,08:55,09:09,PF6
+SCH-0311,T12155,Cement Freight,Freight,DEVL Central (Simulated),2026-11-06,09:00,09:17,P6
+SCH-0312,T12162,Sunrise Express,Express,DEVL Central (Simulated),2026-11-06,09:30,09:35,PF-2
+SCH-0313,T12169,Sunrise Express,Express,DEVL Central (Simulated),2026-11-06,09:30,09:39,PF-1
+SCH-0314,T12176,Coastal Express,Express,DEVL Central (Simulated),2026-11-06,09:35,09:41,P1
+SCH-0315,T12183,Cement Freight,Freight,DEVL Central (Simulated),2026-11-06,09:40,09:51,plat 6
+SCH-0316,T12190,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-06,09:50,09:56,plat 3
+SCH-0317,T12197,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-06,10:10,10:16,P2
+SCH-0318,T12204,Harbour Local,Suburban,DEVL Central (Simulated),2026-11-06,10:30,10:31,4
+SCH-0319,T12211,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-06,10:35,10:37,PF5
+SCH-0320,T12218,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-06,10:55,10:58,Platform 2
+SCH-0321,T12225,Rural Link Passenger,Passenger,DEVL Central (Simulated),2026-11-06,11:00,11:03,PF2
+SCH-0322,T12232,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-06,11:10,11:16,P2
+SCH-0323,T12239,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-06,11:15,11:21,1
+SCH-0324,T12246,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-06,12:10,12:13,Platform 2
+SCH-0325,T12253,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-06,13:55,13:56,P4
+SCH-0326,T12260,Coal Freight,Freight,DEVL Central (Simulated),2026-11-06,14:35,14:47,PF-6
+SCH-0327,T12267,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-06,14:50,14:56,Platform 2
+SCH-0328,T12274,Coastal Express,Express,DEVL Central (Simulated),2026-11-06,15:00,15:08,P2
+SCH-0329,T12281,Grain Freight,Freight,DEVL Central (Simulated),2026-11-06,15:05,15:19,P6
+SCH-0330,T12288,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-06,15:30,15:33,PF6
+SCH-0331,T12295,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-06,15:45,15:50,P2
+SCH-0332,T12302,Container Freight,Freight,DEVL Central (Simulated),2026-11-06,16:05,16:20,Platform 6
+SCH-0333,T12309,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-06,16:10,16:19,plat 3
+SCH-0334,T12316,Hill Queen Express,Express,DEVL Central (Simulated),2026-11-06,16:25,16:31,PF1
+SCH-0335,T12323,Harbour Local,Suburban,DEVL Central (Simulated),2026-11-06,16:45,16:47,Platform 4
+SCH-0336,T12330,Coal Freight,Freight,DEVL Central (Simulated),2026-11-06,16:50,17:09,PF-6
+SCH-0337,T12337,Ring Local,Suburban,DEVL Central (Simulated),2026-11-06,16:55,16:58,6
+SCH-0338,T12344,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-06,17:00,17:02,Platform 4
+SCH-0339,T12351,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-06,17:05,17:06,Platform 5
+SCH-0340,T12358,Rural Link Passenger,Passenger,DEVL Central (Simulated),2026-11-06,17:25,17:31,3
+SCH-0341,T12365,Container Freight,Freight,DEVL Central (Simulated),2026-11-06,17:35,17:45,P6
+SCH-0342,T12372,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-06,17:45,17:46,PF4
+SCH-0343,T12379,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-06,17:50,17:55,plat 2
+SCH-0344,T12386,Container Freight,Freight,DEVL Central (Simulated),2026-11-06,18:10,18:23,PF6
+SCH-0345,T12393,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-06,18:10,18:19,PF3
+SCH-0346,T12400,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-06,18:20,18:23,P4
+SCH-0347,T12407,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-06,18:55,18:58,PF4
+SCH-0348,T12414,Coal Freight,Freight,DEVL Central (Simulated),2026-11-06,19:20,19:34,P6
+SCH-0349,T12421,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-06,19:20,19:21,P5
+SCH-0350,T12428,Sunrise Express,Express,DEVL Central (Simulated),2026-11-06,19:20,19:30,P2
+SCH-0351,T12435,Northern Star,Express,DEVL Central (Simulated),2026-11-06,19:40,19:49,P2
+SCH-0352,T12442,Coastal Express,Express,DEVL Central (Simulated),2026-11-06,19:50,19:55,plat 3
+SCH-0353,T12449,Rural Link Passenger,Passenger,DEVL Central (Simulated),2026-11-06,19:55,19:58,PF-2
+SCH-0354,T12456,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-06,20:05,20:10,plat 2
+SCH-0355,T12463,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-06,20:35,20:38,P5
+SCH-0356,T12470,City Local,Suburban,DEVL Central (Simulated),2026-11-06,21:20,21:21,plat 6
+SCH-0357,T12477,Container Freight,Freight,DEVL Central (Simulated),2026-11-06,21:30,21:45,Platform 6
+SCH-0358,T12484,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-06,21:45,21:50,PF-3
+SCH-0359,T12491,City Local,Suburban,DEVL Central (Simulated),2026-11-06,22:15,22:17,P4
+SCH-0360,T12498,City Local,Suburban,DEVL Central (Simulated),2026-11-06,23:00,23:02,P6
+SCH-0361,T12001,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-07,04:15,04:16,P6
+SCH-0362,T12008,Market Town Passenger,Passenger,DEVL Central (Simulated),2026-11-07,05:05,05:09,PF3
+SCH-0363,T12015,Northern Star,Express,DEVL Central (Simulated),2026-11-07,05:05,05:15,PF3
+SCH-0364,T12022,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-07,05:15,05:21,P3
+SCH-0365,T12029,Capital Link,Express,DEVL Central (Simulated),2026-11-07,05:20,05:29,plat 2
+SCH-0366,T12036,Coastal Express,Express,DEVL Central (Simulated),2026-11-07,05:55,06:00,P1
+SCH-0367,T12043,Ring Local,Suburban,DEVL Central (Simulated),2026-11-07,06:40,06:43,P4
+SCH-0368,T12050,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-07,06:50,06:56,P4
+SCH-0369,T12057,Coastal Express,Express,DEVL Central (Simulated),2026-11-07,07:00,07:10,PF-3
+SCH-0370,T12064,Northern Star,Express,DEVL Central (Simulated),2026-11-07,07:00,07:10,plat 2
+SCH-0371,T12071,Deccan Arrow,Express,DEVL Central (Simulated),2026-11-07,07:05,07:11,P2
+SCH-0372,T12078,Northern Star,Express,DEVL Central (Simulated),2026-11-07,07:55,08:04,PF1
+SCH-0373,T12085,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-07,08:00,08:05,PF4
+SCH-0374,T12092,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-07,08:05,08:09,PF-3
+SCH-0375,T12099,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-07,08:30,08:33,PF-4
+SCH-0376,T12106,Ring Local,Suburban,DEVL Central (Simulated),2026-11-07,08:40,08:41,P4
+SCH-0377,T12113,Cement Freight,Freight,DEVL Central (Simulated),2026-11-07,08:40,08:53,P6
+SCH-0378,T12120,Hill Queen Express,Express,DEVL Central (Simulated),2026-11-07,08:50,08:55,3
+SCH-0379,T12127,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-07,08:50,08:54,PF-2
+SCH-0380,T12134,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-07,08:50,08:51,P5
+SCH-0381,T12141,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-07,08:55,09:01,P2
+SCH-0382,T12148,Coal Freight,Freight,DEVL Central (Simulated),2026-11-07,08:55,09:09,PF-6
+SCH-0383,T12155,Cement Freight,Freight,DEVL Central (Simulated),2026-11-07,09:00,09:17,PF-6
+SCH-0384,T12162,Sunrise Express,Express,DEVL Central (Simulated),2026-11-07,09:30,09:35,P2
+SCH-0385,T12169,Sunrise Express,Express,DEVL Central (Simulated),2026-11-07,09:30,09:39,PF-1
+SCH-0386,T12176,Coastal Express,Express,DEVL Central (Simulated),2026-11-07,09:35,09:41,PF-1
+SCH-0387,T12183,Cement Freight,Freight,DEVL Central (Simulated),2026-11-07,09:40,09:51,PF6
+SCH-0388,T12190,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-07,09:50,09:56,P3
+SCH-0389,T12197,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-07,10:10,10:16,P2
+SCH-0390,T12204,Harbour Local,Suburban,DEVL Central (Simulated),2026-11-07,10:30,10:31,P4
+SCH-0391,T12211,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-07,10:35,10:37,P5
+SCH-0392,T12218,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-07,10:55,10:58,2
+SCH-0393,T12225,Rural Link Passenger,Passenger,DEVL Central (Simulated),2026-11-07,11:00,11:03,P2
+SCH-0394,T12232,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-07,11:10,11:16,PF-2
+SCH-0395,T12239,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-07,11:15,11:21,P1
+SCH-0396,T12246,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-07,12:10,12:13,plat 2
+SCH-0397,T12253,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-07,13:55,13:56,Platform 4
+SCH-0398,T12260,Coal Freight,Freight,DEVL Central (Simulated),2026-11-07,14:35,14:47,PF6
+SCH-0399,T12267,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-07,14:50,14:56,PF-2
+SCH-0400,T12274,Coastal Express,Express,DEVL Central (Simulated),2026-11-07,15:00,15:08,plat 2
+SCH-0401,T12281,Grain Freight,Freight,DEVL Central (Simulated),2026-11-07,15:05,15:19,PF6
+SCH-0402,T12288,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-07,15:30,15:33,P6
+SCH-0403,T12295,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-07,15:45,15:50,PF-2
+SCH-0404,T12302,Container Freight,Freight,DEVL Central (Simulated),2026-11-07,16:05,16:20,P6
+SCH-0405,T12309,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-07,16:10,16:19,P3
+SCH-0406,T12316,Hill Queen Express,Express,DEVL Central (Simulated),2026-11-07,16:25,16:31,Platform 1
+SCH-0407,T12323,Harbour Local,Suburban,DEVL Central (Simulated),2026-11-07,16:45,16:47,P4
+SCH-0408,T12330,Coal Freight,Freight,DEVL Central (Simulated),2026-11-07,16:50,17:09,P6
+SCH-0409,T12337,Ring Local,Suburban,DEVL Central (Simulated),2026-11-07,16:55,16:58,P6
+SCH-0410,T12344,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-07,17:00,17:02,P4
+SCH-0411,T12351,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-07,17:05,17:06,P5
+SCH-0412,T12358,Rural Link Passenger,Passenger,DEVL Central (Simulated),2026-11-07,17:25,17:31,P3
+SCH-0413,T12365,Container Freight,Freight,DEVL Central (Simulated),2026-11-07,17:35,17:45,PF-6
+SCH-0414,T12372,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-07,17:45,17:46,plat 4
+SCH-0415,T12379,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-07,17:50,17:55,P2
+SCH-0416,T12386,Container Freight,Freight,DEVL Central (Simulated),2026-11-07,18:10,18:23,P6
+SCH-0417,T12393,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-07,18:10,18:19,plat 3
+SCH-0418,T12400,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-07,18:20,18:23,P4
+SCH-0419,T12407,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-07,18:55,18:58,P4
+SCH-0420,T12414,Coal Freight,Freight,DEVL Central (Simulated),2026-11-07,19:20,19:34,PF-6
+SCH-0421,T12421,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-07,19:20,19:21,PF5
+SCH-0422,T12428,Sunrise Express,Express,DEVL Central (Simulated),2026-11-07,19:20,19:30,Platform 2
+SCH-0423,T12435,Northern Star,Express,DEVL Central (Simulated),2026-11-07,19:40,19:49,P2
+SCH-0424,T12442,Coastal Express,Express,DEVL Central (Simulated),2026-11-07,19:50,19:55,P3
+SCH-0425,T12449,Rural Link Passenger,Passenger,DEVL Central (Simulated),2026-11-07,19:55,19:58,P2
+SCH-0426,T12456,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-07,20:05,20:10,plat 2
+SCH-0427,T12463,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-07,20:35,20:38,5
+SCH-0428,T12470,City Local,Suburban,DEVL Central (Simulated),2026-11-07,21:20,21:21,P6
+SCH-0429,T12477,Container Freight,Freight,DEVL Central (Simulated),2026-11-07,21:30,21:45,Platform 6
+SCH-0430,T12484,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-07,21:45,21:50,PF-3
+SCH-0431,T12491,City Local,Suburban,DEVL Central (Simulated),2026-11-07,22:15,22:17,PF-4
+SCH-0432,T12498,City Local,Suburban,DEVL Central (Simulated),2026-11-07,23:00,23:02,PF-6
+SCH-0433,T12001,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-08,04:15,04:16,PF6
+SCH-0434,T12008,Market Town Passenger,Passenger,DEVL Central (Simulated),2026-11-08,05:05,05:09,PF3
+SCH-0435,T12015,Northern Star,Express,DEVL Central (Simulated),2026-11-08,05:05,05:15,PF3
+SCH-0436,T12022,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-08,05:15,05:21,PF-3
+SCH-0437,T12029,Capital Link,Express,DEVL Central (Simulated),2026-11-08,05:20,05:29,PF2
+SCH-0438,T12036,Coastal Express,Express,DEVL Central (Simulated),2026-11-08,05:55,06:00,PF-1
+SCH-0439,T12043,Ring Local,Suburban,DEVL Central (Simulated),2026-11-08,06:40,06:43,Platform 4
+SCH-0440,T12050,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-08,06:50,06:56,P4
+SCH-0441,T12057,Coastal Express,Express,DEVL Central (Simulated),2026-11-08,07:00,07:10,PF-3
+SCH-0442,T12064,Northern Star,Express,DEVL Central (Simulated),2026-11-08,07:00,07:10,plat 2
+SCH-0443,T12071,Deccan Arrow,Express,DEVL Central (Simulated),2026-11-08,07:05,07:11,P2
+SCH-0444,T12078,Northern Star,Express,DEVL Central (Simulated),2026-11-08,07:55,08:04,plat 1
+SCH-0445,T12085,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-08,08:00,08:05,Platform 4
+SCH-0446,T12092,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-08,08:05,08:09,3
+SCH-0447,T12099,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-08,08:30,08:33,Platform 4
+SCH-0448,T12106,Ring Local,Suburban,DEVL Central (Simulated),2026-11-08,08:40,08:41,PF-4
+SCH-0449,T12113,Cement Freight,Freight,DEVL Central (Simulated),2026-11-08,08:40,08:53,P6
+SCH-0450,T12120,Hill Queen Express,Express,DEVL Central (Simulated),2026-11-08,08:50,08:55,Platform 3
+SCH-0451,T12127,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-08,08:50,08:54,P2
+SCH-0452,T12134,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-08,08:50,08:51,P5
+SCH-0453,T12141,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-08,08:55,09:01,plat 2
+SCH-0454,T12148,Coal Freight,Freight,DEVL Central (Simulated),2026-11-08,08:55,09:09,PF-6
+SCH-0455,T12155,Cement Freight,Freight,DEVL Central (Simulated),2026-11-08,09:00,09:17,PF6
+SCH-0456,T12162,Sunrise Express,Express,DEVL Central (Simulated),2026-11-08,09:30,09:35,PF2
+SCH-0457,T12169,Sunrise Express,Express,DEVL Central (Simulated),2026-11-08,09:30,09:39,PF-1
+SCH-0458,T12176,Coastal Express,Express,DEVL Central (Simulated),2026-11-08,09:35,09:41,plat 1
+SCH-0459,T12183,Cement Freight,Freight,DEVL Central (Simulated),2026-11-08,09:40,09:51,plat 6
+SCH-0460,T12190,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-08,09:50,09:56,PF-3
+SCH-0461,T12197,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-08,10:10,10:16,PF-2
+SCH-0462,T12204,Harbour Local,Suburban,DEVL Central (Simulated),2026-11-08,10:30,10:31,4
+SCH-0463,T12211,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-08,10:35,10:37,PF-5
+SCH-0464,T12218,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-08,10:55,10:58,Platform 2
+SCH-0465,T12225,Rural Link Passenger,Passenger,DEVL Central (Simulated),2026-11-08,11:00,11:03,P2
+SCH-0466,T12232,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-08,11:10,11:16,PF-2
+SCH-0467,T12239,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-08,11:15,11:21,P1
+SCH-0468,T12246,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-08,12:10,12:13,PF-2
+SCH-0469,T12253,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-08,13:55,13:56,Platform 4
+SCH-0470,T12260,Coal Freight,Freight,DEVL Central (Simulated),2026-11-08,14:35,14:47,P6
+SCH-0471,T12267,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-08,14:50,14:56,PF-2
+SCH-0472,T12274,Coastal Express,Express,DEVL Central (Simulated),2026-11-08,15:00,15:08,PF-2
+SCH-0473,T12281,Grain Freight,Freight,DEVL Central (Simulated),2026-11-08,15:05,15:19,PF-6
+SCH-0474,T12288,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-08,15:30,15:33,PF-6
+SCH-0475,T12295,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-08,15:45,15:50,P2
+SCH-0476,T12302,Container Freight,Freight,DEVL Central (Simulated),2026-11-08,16:05,16:20,Platform 6
+SCH-0477,T12309,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-08,16:10,16:19,plat 3
+SCH-0478,T12316,Hill Queen Express,Express,DEVL Central (Simulated),2026-11-08,16:25,16:31,plat 1
+SCH-0479,T12323,Harbour Local,Suburban,DEVL Central (Simulated),2026-11-08,16:45,16:47,P4
+SCH-0480,T12330,Coal Freight,Freight,DEVL Central (Simulated),2026-11-08,16:50,17:09,PF6
+SCH-0481,T12337,Ring Local,Suburban,DEVL Central (Simulated),2026-11-08,16:55,16:58,P6
+SCH-0482,T12344,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-08,17:00,17:02,PF-4
+SCH-0483,T12351,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-08,17:05,17:06,P5
+SCH-0484,T12358,Rural Link Passenger,Passenger,DEVL Central (Simulated),2026-11-08,17:25,17:31,PF-3
+SCH-0485,T12365,Container Freight,Freight,DEVL Central (Simulated),2026-11-08,17:35,17:45,P6
+SCH-0486,T12372,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-08,17:45,17:46,PF4
+SCH-0487,T12379,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-08,17:50,17:55,P2
+SCH-0488,T12386,Container Freight,Freight,DEVL Central (Simulated),2026-11-08,18:10,18:23,PF-6
+SCH-0489,T12393,Golden Plains Express,Express,DEVL Central (Simulated),2026-11-08,18:10,18:19,P3
+SCH-0490,T12400,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-08,18:20,18:23,P4
+SCH-0491,T12407,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-08,18:55,18:58,plat 4
+SCH-0492,T12414,Coal Freight,Freight,DEVL Central (Simulated),2026-11-08,19:20,19:34,PF-6
+SCH-0493,T12421,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-08,19:20,19:21,PF5
+SCH-0494,T12428,Sunrise Express,Express,DEVL Central (Simulated),2026-11-08,19:20,19:30,PF2
+SCH-0495,T12435,Northern Star,Express,DEVL Central (Simulated),2026-11-08,19:40,19:49,P2
+SCH-0496,T12442,Coastal Express,Express,DEVL Central (Simulated),2026-11-08,19:50,19:55,PF-3
+SCH-0497,T12449,Rural Link Passenger,Passenger,DEVL Central (Simulated),2026-11-08,19:55,19:58,PF-2
+SCH-0498,T12456,Lakeside Passenger,Passenger,DEVL Central (Simulated),2026-11-08,20:05,20:10,P2
+SCH-0499,T12463,Suburb Fast Local,Suburban,DEVL Central (Simulated),2026-11-08,20:35,20:38,5
+SCH-0500,T12470,City Local,Suburban,DEVL Central (Simulated),2026-11-08,21:20,21:21,PF-6
+SCH-0501,T12477,Container Freight,Freight,DEVL Central (Simulated),2026-11-08,21:30,21:45,P6
+SCH-0502,T12484,Valley Passenger,Passenger,DEVL Central (Simulated),2026-11-08,21:45,21:50,P3
+SCH-0503,T12491,City Local,Suburban,DEVL Central (Simulated),2026-11-08,22:15,22:17,PF4
+SCH-0504,T12498,City Local,Suburban,DEVL Central (Simulated),2026-11-08,23:00,23:02,plat 6
+SCH-0174,T12204,Harbour Local,Suburban,DEVL Central (Simulated),2026-11-04,10:30,10:31,Platform 4
+SCH-0275,T12407,Metro Shuttle,Suburban,DEVL Central (Simulated),2026-11-05,18:55,18:58,Platform 4
+SCH-0490,T12400,Hilltop Passenger,Passenger,DEVL Central (Simulated),2026-11-08,18:20,18:23,P4
