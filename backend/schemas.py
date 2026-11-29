@@ -4,7 +4,7 @@ schemas.py
 Pydantic models: they describe the shape of data going IN and OUT of the API.
 FastAPI uses them to validate requests and to build the /docs page.
 """
-from typing import Optional
+from typing import Literal, Optional
 
 from pydantic import BaseModel, Field
 
@@ -37,3 +37,28 @@ class ProcessRequest(BaseModel):
 class ProcessResponse(BaseModel):
     etl: dict
     congestion: dict
+
+
+# ---------------------------------------------------------------------------
+# Bookings
+# ---------------------------------------------------------------------------
+EMAIL_PATTERN = r"^[^@\s]+@[^@\s]+\.[^@\s]+$"
+PHONE_PATTERN = r"^[0-9+\- ]{7,20}$"
+TravelClass = Literal["Second Class", "First Class"]
+
+
+class BookingCreate(BaseModel):
+    schedule_id: str = Field(..., max_length=20)
+    passenger_name: str = Field(..., min_length=2, max_length=100)
+    passenger_email: str = Field(..., pattern=EMAIL_PATTERN, max_length=150)
+    passenger_phone: Optional[str] = Field(None, pattern=PHONE_PATTERN)
+    seats: int = Field(..., ge=1, le=10)
+    travel_class: TravelClass = "Second Class"
+
+
+class BookingUpdate(BaseModel):
+    passenger_name: Optional[str] = Field(None, min_length=2, max_length=100)
+    passenger_email: Optional[str] = Field(None, pattern=EMAIL_PATTERN, max_length=150)
+    passenger_phone: Optional[str] = Field(None, pattern=PHONE_PATTERN)
+    seats: Optional[int] = Field(None, ge=1, le=10)
+    travel_class: Optional[TravelClass] = None

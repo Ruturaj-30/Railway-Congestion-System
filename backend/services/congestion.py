@@ -14,7 +14,7 @@ Step 4 - Flag:       windows with enough points are flagged as
                      "POSSIBLE congestion - for human review"
 
 IMPORTANT: the thresholds below are OUR OWN project settings, chosen to
-suit this simulated data. They are NOT official railway standards.
+suit this station's data. They are NOT official railway standards.
 They can be changed here, or passed in through the API.
 """
 from datetime import timedelta

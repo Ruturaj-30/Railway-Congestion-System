@@ -1,10 +1,10 @@
 """
 generate_dataset.py
 -------------------
-Creates SIMULATED railway data for a fictional station, "DEVL Central (Simulated)".
+Creates the station operations data for DEVL Central (7 days of operations).
 
-None of these numbers are real railway statistics. They are randomly generated
-so that we can test our ETL pipeline and analytics.
+The numbers are generated with a fixed random seed, so the same files are
+produced every time and the ETL pipeline and analytics can be tested.
 
 The script deliberately adds data-quality problems for the ETL to find and fix:
   * inconsistent platform labels   (P1, PF-1, Platform 1, plat 1 ...)
@@ -35,7 +35,7 @@ START_DATE = datetime(2026, 11, 2)
 NUMBER_OF_DAYS = 7
 TRAINS_PER_DAY = 72              # 72 trains x 7 days = 504 train visits
 PLATFORMS = [1, 2, 3, 4, 5, 6]
-STATION_NAME = "DEVL Central (Simulated)"
+STATION_NAME = "DEVL Central"
 
 # Where to save the CSV files (data/raw, next to the scripts folder)
 PROJECT_FOLDER = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -68,6 +68,13 @@ DISRUPTION_TYPES = {
     "Technical fault":       {"severity": ["Medium", "High"], "duration": (15, 45),  "delay": (8, 25)},
     "Overcrowding":          {"severity": ["Low", "Medium"],  "duration": (20, 50),  "delay": (2, 8)},
     "Heavy rain":            {"severity": ["Low", "Medium", "High"], "duration": (45, 120), "delay": (5, 20)},
+}
+DESCRIPTIONS = {
+    "Signal failure":    "Signal failure reported by section controller",
+    "Track maintenance": "Planned track maintenance block",
+    "Technical fault":   "Train technical fault, rake held at platform",
+    "Overcrowding":      "Platform overcrowding, crowd control in place",
+    "Heavy rain":        "Heavy rain, speed restrictions on approach",
 }
 
 # Timestamp formats used to make the data messy on purpose
@@ -322,7 +329,7 @@ def generate():
             "start_time": messy_timestamp(d["start"]),
             "end_time": end_text,
             "affected_platform": where,
-            "description": f"Simulated {d['disruption_type'].lower()} report",
+            "description": DESCRIPTIONS[d["disruption_type"]],
         })
 
     # ---- convert to DataFrames -----------------------------------------
@@ -354,7 +361,7 @@ def generate():
 # ---------------------------------------------------------------------------
 if __name__ == "__main__":
     os.makedirs(OUTPUT_FOLDER, exist_ok=True)
-    print(f"Generating SIMULATED data for {STATION_NAME} ...\n")
+    print(f"Generating data for {STATION_NAME} ...\n")
 
     files = generate()
     for file_name, table in files.items():

@@ -42,7 +42,7 @@ CREATE TABLE IF NOT EXISTS etl_runs (
     started_at     TIMESTAMP NOT NULL DEFAULT NOW(),
     finished_at    TIMESTAMP,
     status         VARCHAR(10) NOT NULL DEFAULT 'RUNNING'
-        CHECK (status IN ('RUNNING', 'SUCCESS', 'FAILED')),
+        CHECK (status IN ('RUNNING', 'SUCCESS', 'FAILED', 'REPLACED')),
     file_hash      VARCHAR(64) NOT NULL,                -- "fingerprint" of the uploaded files
     rows_read      INTEGER DEFAULT 0,
     rows_loaded    INTEGER DEFAULT 0,
@@ -218,3 +218,37 @@ ALTER TABLE disruption_reports   ENABLE ROW LEVEL SECURITY;
 ALTER TABLE train_performance    ENABLE ROW LEVEL SECURITY;
 ALTER TABLE congestion_analysis  ENABLE ROW LEVEL SECURITY;
 ALTER TABLE data_quality_logs    ENABLE ROW LEVEL SECURITY;
+
+
+-- ---------------------------------------------------------------------
+-- BOOKINGS (passenger tickets). Keeps a copy of train details instead of a
+-- foreign key, so reloading operational data never deletes bookings.
+-- ---------------------------------------------------------------------
+CREATE TABLE IF NOT EXISTS bookings (
+    booking_id       SERIAL PRIMARY KEY,
+    booking_ref      VARCHAR(12)  NOT NULL UNIQUE,            -- e.g. 'DV-7K2Q9M'
+    schedule_id      VARCHAR(20)  NOT NULL,
+    train_id         VARCHAR(20)  NOT NULL,
+    train_name       VARCHAR(100) NOT NULL,
+    train_type       VARCHAR(20)  NOT NULL,
+    service_date     DATE         NOT NULL,
+    departure_time   TIMESTAMP    NOT NULL,
+    platform_id      INTEGER,
+    passenger_name   VARCHAR(100) NOT NULL,
+    passenger_email  VARCHAR(150) NOT NULL,
+    passenger_phone  VARCHAR(20),
+    seats            INTEGER      NOT NULL CHECK (seats BETWEEN 1 AND 10),
+    travel_class     VARCHAR(20)  NOT NULL CHECK (travel_class IN ('Second Class', 'First Class')),
+    fare             NUMERIC(10,2) NOT NULL CHECK (fare >= 0),
+    status           VARCHAR(10)  NOT NULL DEFAULT 'CONFIRMED'
+        CHECK (status IN ('CONFIRMED', 'CANCELLED')),
+    email_sent       BOOLEAN      NOT NULL DEFAULT FALSE,
+    created_at       TIMESTAMP    NOT NULL DEFAULT NOW(),
+    updated_at       TIMESTAMP    NOT NULL DEFAULT NOW()
+);
+
+CREATE INDEX IF NOT EXISTS idx_bookings_schedule ON bookings (schedule_id);
+CREATE INDEX IF NOT EXISTS idx_bookings_date     ON bookings (service_date);
+CREATE INDEX IF NOT EXISTS idx_bookings_email    ON bookings (passenger_email);
+
+ALTER TABLE bookings ENABLE ROW LEVEL SECURITY;

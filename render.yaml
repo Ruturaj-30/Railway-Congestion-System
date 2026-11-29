@@ -1,0 +1,37 @@
+# Render Blueprint: creates BOTH parts in one go.
+#   1. devl-rail-backend  - the FastAPI server (Python web service)
+#   2. devl-rail-website  - the operator website (static site, does not sleep)
+# Secrets (sync: false) are typed into Render's dashboard, never stored in this file.
+services:
+  - type: web
+    name: devl-rail-backend
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.14.6
+      - key: DATABASE_URL
+        sync: false
+      - key: API_KEY
+        sync: false
+      - key: ALLOWED_ORIGINS        # the website address, e.g. https://devl-rail-website.onrender.com
+        sync: false
+      # Optional, only for emailing e-tickets (Gmail app password):
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_PORT
+        value: "587"
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASSWORD
+        sync: false
+
+  - type: web
+    name: devl-rail-website
+    runtime: static
+    buildCommand: echo "No build needed"
+    staticPublishPath: ./website

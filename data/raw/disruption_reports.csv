@@ -1,15 +1,15 @@
 disruption_id,disruption_type,severity,start_time,end_time,affected_platform,description
-DIS-001,Overcrowding,Low,2026-11-08 18:10:00,08/11/2026 18:53,P2,Simulated overcrowding report
-DIS-002,Track maintenance,Low,2026-11-08T08:45,08/11/2026 11:37,Platform 4,Simulated track maintenance report
-DIS-003,Technical fault,Medium,2026-11-03 21:40:00,03/11/2026 22:24,Platform 4,Simulated technical fault report
-DIS-004,Track maintenance,Medium,2026-11-04 21:45:00,,Platform 1,Simulated track maintenance report
-DIS-005,Signal failure,High,2026-11-08 15:00:00,2026-11-08 15:34:00,PF-2,Simulated signal failure report
-DIS-006,Technical fault,Medium,04/11/2026 21:55,2026-11-04T22:37,PF-2,Simulated technical fault report
-DIS-007,Track maintenance,Low,02/11/2026 13:30,2026-11-02 15:12:00,PF3,Simulated track maintenance report
-DIS-008,Technical fault,High,08/11/2026 12:25,2026-11-08 13:00:00,plat 5,Simulated technical fault report
-DIS-009,Heavy rain,Low,2026-11-07T12:00,,ALL,Simulated heavy rain report
-DIS-010,Track maintenance,Low,04/11/2026 17:20,2026-11-04 18:53:00,Platform 1,Simulated track maintenance report
-DIS-011,Overcrowding,Medium,06/11/2026 12:20,06-Nov-2026 01:03 PM,P3,Simulated overcrowding report
-DIS-012,Heavy rain,High,06-Nov-2026 07:25 AM,2026-11-06 08:59:00,ALL,Simulated heavy rain report
-DIS-013,Technical fault,Medium,03/11/2026 05:55,2026-11-03 06:32:00,plat 4,Simulated technical fault report
-DIS-014,Heavy rain,Medium,2026-11-06 19:35:00,2026-11-06 20:45:00,ALL,Simulated heavy rain report
+DIS-001,Overcrowding,Low,2026-11-08 18:10:00,08/11/2026 18:53,P2,"Platform overcrowding, crowd control in place"
+DIS-002,Track maintenance,Low,2026-11-08T08:45,08/11/2026 11:37,Platform 4,Planned track maintenance block
+DIS-003,Technical fault,Medium,2026-11-03 21:40:00,03/11/2026 22:24,Platform 4,"Train technical fault, rake held at platform"
+DIS-004,Track maintenance,Medium,2026-11-04 21:45:00,,Platform 1,Planned track maintenance block
+DIS-005,Signal failure,High,2026-11-08 15:00:00,2026-11-08 15:34:00,PF-2,Signal failure reported by section controller
+DIS-006,Technical fault,Medium,04/11/2026 21:55,2026-11-04T22:37,PF-2,"Train technical fault, rake held at platform"
+DIS-007,Track maintenance,Low,02/11/2026 13:30,2026-11-02 15:12:00,PF3,Planned track maintenance block
+DIS-008,Technical fault,High,08/11/2026 12:25,2026-11-08 13:00:00,plat 5,"Train technical fault, rake held at platform"
+DIS-009,Heavy rain,Low,2026-11-07T12:00,,ALL,"Heavy rain, speed restrictions on approach"
+DIS-010,Track maintenance,Low,04/11/2026 17:20,2026-11-04 18:53:00,Platform 1,Planned track maintenance block
+DIS-011,Overcrowding,Medium,06/11/2026 12:20,06-Nov-2026 01:03 PM,P3,"Platform overcrowding, crowd control in place"
+DIS-012,Heavy rain,High,06-Nov-2026 07:25 AM,2026-11-06 08:59:00,ALL,"Heavy rain, speed restrictions on approach"
+DIS-013,Technical fault,Medium,03/11/2026 05:55,2026-11-03 06:32:00,plat 4,"Train technical fault, rake held at platform"
+DIS-014,Heavy rain,Medium,2026-11-06 19:35:00,2026-11-06 20:45:00,ALL,"Heavy rain, speed restrictions on approach"
